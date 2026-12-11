@@ -1,0 +1,1 @@
+Place approved JPG, PNG or WebP photos in this folder. Add each photo filename, title, alt text and caption to ../gallery.js. The carousel displays only photos that load successfully and advances every five seconds if two or more are available. Do not include sensitive location metadata or unpublished data.

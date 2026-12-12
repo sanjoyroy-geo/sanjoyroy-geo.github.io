@@ -380,6 +380,33 @@ body.dark .collab-marker span{background:radial-gradient(circle at 32% 25%,#369e
 .collab-popup li{margin:6px 0}
 
 @media(max-width:820px){#collab-map{height:clamp(230px,55vw,330px);flex:none}}
+
+/* Editorial photo album */
+#gallery .album{padding:0;overflow:hidden;border-radius:16px;box-shadow:0 12px 35px #0002}
+#gallery .album-stage{display:grid;isolation:isolate;position:relative;aspect-ratio:2.15;grid-template-rows:minmax(0,1fr);min-height:240px;max-height:480px;background:#10232e;overflow:hidden}
+#gallery .album-backdrop{position:absolute;inset:-25px;width:calc(100% + 50px);height:calc(100% + 50px);object-fit:cover;filter:blur(32px) brightness(.48) saturate(.85);opacity:.85;z-index:-1}
+#gallery #album-image{position:relative;inset:auto;width:100%;height:100%;min-height:0;object-fit:contain;object-position:center;background:transparent;z-index:1}
+#gallery .album-stage:after{content:'';position:absolute;inset:0;box-shadow:inset 0 0 75px #0003;pointer-events:none;z-index:2}
+#gallery .album-tag{position:absolute;top:16px;left:18px;background:#10232ed9;color:#fff;border:1px solid #ffffff40;border-radius:5px;padding:6px 12px;z-index:3;font-size:10px;letter-spacing:1.6px;font-weight:700;text-transform:uppercase}
+#gallery .album-footer{padding:20px 26px;gap:20px;align-items:center}
+#gallery .album-caption h3{font-size:clamp(18px,2.2vw,24px);margin:0 0 4px;letter-spacing:-.4px}
+#gallery .album-caption p{margin:0;color:var(--muted);font-size:14px}
+#gallery .album-controls .btn{border-radius:50%;width:42px;height:42px;min-width:42px;min-height:42px;padding:0;font-size:19px;line-height:1}
+#gallery #album-toggle{border-radius:24px;width:auto;padding:0 15px;font-size:12px}
+#gallery #album-counter{font-variant-numeric:tabular-nums;white-space:nowrap}
+#gallery .album-dots{display:flex;justify-content:flex-start;gap:9px;padding:0 26px 22px;overflow-x:auto;flex-wrap:nowrap}
+#gallery .album-dot{flex:0 0 86px;width:86px;height:58px;display:block;border:2px solid transparent;padding:2px;border-radius:8px;opacity:.65;transition:opacity .2s,border-color .2s;background:transparent;overflow:hidden}
+#gallery .album-dot:before{display:none}
+#gallery .album-dot img{display:block;width:100%;height:100%;object-fit:cover;border-radius:4px}
+#gallery .album-dot[aria-current=true]{border-color:var(--gold);opacity:1}
+#gallery .album-dot:hover,#gallery .album-dot:focus-visible{opacity:1}
+#gallery .album-progress{height:3px;background:var(--line)}
+#gallery .album-progress span{display:block;width:0;height:100%;background:var(--gold)}
+#gallery .album-progress.running span{animation:album-progress 5s linear forwards}
+@keyframes album-progress{from{width:0}to{width:100%}}
+@media(max-width:600px){#gallery .album-stage{aspect-ratio:4/3;min-height:0}#gallery .album-footer{align-items:flex-start;padding:16px;gap:12px}#gallery .album-dots{padding:0 16px 16px}#gallery .album-dot{flex-basis:65px;width:65px;height:46px}#gallery .album-tag{top:10px;left:10px;font-size:9px}}
+@media(prefers-reduced-motion:reduce){#gallery .album-progress.running span{animation:none}#gallery .album-dot{transition:none}}
+
 </style><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 </head>
 <body>
@@ -396,7 +423,7 @@ body.dark .collab-marker span{background:radial-gradient(circle at 32% 25%,#369e
 <a href="#projects">Projects</a>
 <a href="#equipment">Tools</a>
 <a href="#cv">CV</a>
-<a href="#blog">Blog</a>
+<a href="#blog">2 Minutes Blog</a>
 <a href="#gallery">Gallery</a>
 <a href="#contact">Contact</a>
 <button class="theme" id="theme" aria-label="Toggle dark mode" aria-pressed="false">◐</button>
@@ -680,6 +707,7 @@ body.dark .collab-marker span{background:radial-gradient(circle at 32% 25%,#369e
 <div class="eyebrow">07 / Research notes</div>
 <h2>2 Minutes Blog</h2>
 </div>
+<p>Draft research notes prepared for author review before publication.</p>
 </div>
 <div class="grid blog">
 <article class="card">
@@ -721,6 +749,8 @@ body.dark .collab-marker span{background:radial-gradient(circle at 32% 25%,#369e
 </div>
 <div class="card album" id="album" role="region" aria-roledescription="carousel" aria-label="Research photo album">
 <div class="album-stage">
+<img class="album-backdrop" id="album-backdrop" alt="" aria-hidden="true" hidden>
+<span class="album-tag">Research &amp; academic life</span>
 <div class="album-placeholder" id="album-placeholder">
 <svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5">
 <rect x="7" y="11" width="50" height="42" rx="5"/>
@@ -732,6 +762,7 @@ body.dark .collab-marker span{background:radial-gradient(circle at 32% 25%,#369e
 </div>
 <img id="album-image" alt="" hidden>
 </div>
+<div class="album-progress" id="album-progress" aria-hidden="true" hidden><span></span></div>
 <div class="album-footer">
 <div class="album-caption" id="album-caption">
 <h3 id="album-title">Fieldwork &amp; academic life</h3>
@@ -750,7 +781,7 @@ body.dark .collab-marker span{background:radial-gradient(circle at 32% 25%,#369e
 <div id="album-dots" class="album-dots" aria-label="Choose photograph" hidden>
 </div>
 </div>
-<p id="gallery-note" class="note">Add your own photographs to the album. The slideshow advances automatically every five seconds when at least two photographs are available.</p>
+<p id="gallery-note" class="note">A visual record of fieldwork, research presentations and academic life.</p>
 </section>
 </div>
 <section class="contact" id="contact">
@@ -811,15 +842,16 @@ const drawings={drone:'<path d="M22 30h20l5 12H17zM10 15l16 13m28-13L38 28M10 49
 // Photo album: only display real, successfully loaded images.
 (()=>{const el=id=>document.getElementById(id), stage=el('album'), image=el('album-image'), placeholder=el('album-placeholder'), controls=el('album-controls'), dots=el('album-dots'), toggle=el('album-toggle');
 const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');let playing=!reduced.matches, slides=[],index=0,timer=null,hover=false,focusWithin=false;
-const stop=()=>{if(timer!==null){clearInterval(timer);timer=null}};
-const schedule=()=>{stop();if(playing&&!hover&&!focusWithin&&!document.hidden&&slides.length>1)timer=setInterval(()=>show(index+1),5000)};
+const progress=el("album-progress"); const backdrop=el("album-backdrop");
+const stop=()=>{if(timer!==null){clearInterval(timer);timer=null}progress.classList.remove("running")};
+const schedule=()=>{stop();if(playing&&!hover&&!focusWithin&&!document.hidden&&slides.length>1){progress.classList.add("running");timer=setInterval(()=>{show(index+1);progress.classList.remove("running");void progress.offsetWidth;progress.classList.add("running")},5000)}};
 const sync=()=>{toggle.textContent=playing?'Pause':'Play';toggle.setAttribute('aria-label',playing?'Pause automatic slideshow':'Play automatic slideshow')};
-function show(i){if(!slides.length)return;index=(i+slides.length)%slides.length;const photo=slides[index];image.src=photo.loadedSrc;image.alt=photo.alt||photo.title||'Research photograph';image.hidden=false;placeholder.hidden=true;image.classList.remove('fade-in');void image.offsetWidth;image.classList.add('fade-in');el('album-title').textContent=photo.title||'Research photograph';el('album-description').textContent=photo.caption||'';el('album-counter').textContent=`${index+1} / ${slides.length}`;[...dots.children].forEach((b,j)=>b.setAttribute('aria-current',String(j===index)));}
+function show(i){if(!slides.length)return;index=(i+slides.length)%slides.length;const photo=slides[index];image.src=photo.loadedSrc;backdrop.src=photo.loadedSrc;backdrop.hidden=false;image.alt=photo.alt||photo.title||'Research photograph';image.hidden=false;placeholder.hidden=true;image.classList.remove('fade-in');void image.offsetWidth;image.classList.add('fade-in');el('album-title').textContent=photo.title||'Research photograph';el('album-description').textContent=photo.caption||'';el('album-counter').textContent=`${index+1} / ${slides.length}`;[...dots.children].forEach((b,j)=>b.setAttribute('aria-current',String(j===index)));}
 function move(i){show(i);schedule()}
 el('album-prev').addEventListener('click',()=>move(index-1));el('album-next').addEventListener('click',()=>move(index+1));toggle.addEventListener('click',()=>{playing=!playing;sync();schedule()});stage.addEventListener('mouseenter',()=>{hover=true;schedule()});stage.addEventListener('mouseleave',()=>{hover=false;schedule()});stage.addEventListener('focusin',()=>{focusWithin=true;schedule()});stage.addEventListener('focusout',e=>{if(!stage.contains(e.relatedTarget)){focusWithin=false;schedule()}});document.addEventListener('visibilitychange',schedule);reduced.addEventListener('change',e=>{if(e.matches)playing=false;sync();schedule()});
 function verify(photo){return new Promise(resolve=>{const probe=new Image();let settled=false;const finish=v=>{if(!settled){settled=true;clearTimeout(timeout);resolve(v)}};const timeout=setTimeout(()=>finish(null),8000);probe.onload=()=>finish({...photo,loadedSrc:probe.src});probe.onerror=()=>{if(photo.fallback&&probe.getAttribute('src')!==photo.fallback)probe.src=photo.fallback;else finish(null)};probe.src=photo.src})}
 const configured=(window.GALLERY||[]).filter(p=>p&&/^assets\/gallery\/[a-zA-Z0-9_.-]+$/.test(p.src||''));const initial=[{src:'assets/profile.jpg',fallback:'https://www.lsu.edu/ga/images/2025gradstudents/sr.png',title:'Academic profile',alt:'Academic profile photograph',caption:'Louisiana State University'},...configured];
-Promise.all(initial.map(verify)).then(results=>{slides=results.filter(Boolean);if(!slides.length)return;controls.hidden=slides.length<2;dots.hidden=slides.length<2;if(slides.length>1)slides.forEach((p,i)=>{const b=document.createElement('button');b.type='button';b.className='album-dot';b.setAttribute('aria-label',`Show photograph ${i+1}: ${p.title||'Research photograph'}`);b.addEventListener('click',()=>move(i));dots.appendChild(b)});sync();show(0);schedule()});
+Promise.all(initial.map(verify)).then(results=>{slides=results.filter(Boolean);if(!slides.length)return;controls.hidden=slides.length<2;dots.hidden=slides.length<2;progress.hidden=slides.length<2;if(slides.length>1)slides.forEach((p,i)=>{const b=document.createElement('button');b.type='button';b.className='album-dot';b.setAttribute('aria-label',`Show photograph ${i+1}: ${p.title||'Research photograph'}`);const thumb=document.createElement('img');thumb.src=p.loadedSrc;thumb.alt='';thumb.loading='lazy';b.appendChild(thumb);b.addEventListener('click',()=>move(i));dots.appendChild(b)});sync();show(0);schedule()});
 })();
 
 if(cfg.autoCitations!==false)refreshCounts();

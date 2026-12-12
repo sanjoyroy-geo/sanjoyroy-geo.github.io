@@ -997,7 +997,8 @@ if(cfg.autoCitations!==false)refreshCounts();
       popup.append(list);marker.bindPopup(popup,{maxWidth:300});shown++;
     }
     const date=new Date(data.updated_at);
-    note.textContent=(shown?'Google Scholar / OpenAlex · Publication affiliation countries':'No mapped affiliation countries')+(Number.isNaN(date.getTime())?'':' · Updated '+date.toLocaleDateString())+(missing.length?' · Unmapped codes: '+missing.join(', '):'');
+    note.hidden = true;
+    note.style.display = 'none';
     if(window.ResizeObserver){let width=target.clientWidth,height=target.clientHeight;new ResizeObserver(()=>{if(target.clientWidth!==width||target.clientHeight!==height){width=target.clientWidth;height=target.clientHeight;fitWorld();}}).observe(target);}
   } catch(error) { note.textContent='Collaboration map unavailable. Please try again later.'; console.warn('Collaboration map:',error.message); }
 })();

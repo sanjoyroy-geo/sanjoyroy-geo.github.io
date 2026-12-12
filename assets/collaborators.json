@@ -1,0 +1,1104 @@
+{
+  "updated_at": "2026-12-12T18:11:32.369451+00:00",
+  "source": "Google Scholar via SerpApi; OpenAlex publication authorships",
+  "scholar_publications": 27,
+  "matched_publications": 19,
+  "unique_collaborators": 67,
+  "countries": [
+    {
+      "country_code": "AU",
+      "count": 4,
+      "collaborators": [
+        {
+          "author_id": "https://openalex.org/A5059040421",
+          "name": "Biswajeet Pradhan",
+          "country_code": "AU",
+          "institutions": [
+            "University of Technology Sydney"
+          ],
+          "papers": [
+            "https://openalex.org/W2959337681",
+            "https://openalex.org/W2963673073",
+            "https://openalex.org/W4405348770",
+            "https://openalex.org/W4415120205"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5081945834",
+          "name": "Muhammad Al-Amin Hoque",
+          "country_code": "AU",
+          "institutions": [
+            "University of Technology Sydney"
+          ],
+          "papers": [
+            "https://openalex.org/W2959337681",
+            "https://openalex.org/W2963673073",
+            "https://openalex.org/W4403154302",
+            "https://openalex.org/W4415120205"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5134683569",
+          "name": "Porni Mollick",
+          "country_code": "AU",
+          "institutions": [
+            "Charles Darwin University"
+          ],
+          "papers": [
+            "https://openalex.org/W4412587813"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5015140216",
+          "name": "Sharif A. Mukul",
+          "country_code": "AU",
+          "institutions": [
+            "University of the Sunshine Coast"
+          ],
+          "papers": [
+            "https://openalex.org/W4405348770"
+          ]
+        }
+      ]
+    },
+    {
+      "country_code": "BD",
+      "count": 32,
+      "collaborators": [
+        {
+          "author_id": "https://openalex.org/A5111354529",
+          "name": "Afifa Razzaque",
+          "country_code": "BD",
+          "institutions": [],
+          "papers": [
+            "https://openalex.org/W4403154302"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5071567942",
+          "name": "Arif Uddin Ahmad",
+          "country_code": "BD",
+          "institutions": [
+            "Patuakhali Science and Technology University"
+          ],
+          "papers": [
+            "https://openalex.org/W4412587813"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5014080762",
+          "name": "Bandhan Dhar",
+          "country_code": "BD",
+          "institutions": [
+            "University of Dhaka"
+          ],
+          "papers": [
+            "https://openalex.org/W3106655698"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5087885591",
+          "name": "Eshita Eva",
+          "country_code": "BD",
+          "institutions": [
+            "University of Dhaka"
+          ],
+          "papers": [
+            "https://openalex.org/W3009799203"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5040806019",
+          "name": "Farhana Rahman",
+          "country_code": "BD",
+          "institutions": [
+            "Jahangirnagar University"
+          ],
+          "papers": [
+            "https://openalex.org/W3009799203"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5047513672",
+          "name": "Ibrahim Khalil Al Haidar",
+          "country_code": "BD",
+          "institutions": [
+            "University of Chittagong"
+          ],
+          "papers": [
+            "https://openalex.org/W4292582807"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5042245725",
+          "name": "Jakeya Yeasmin",
+          "country_code": "BD",
+          "institutions": [
+            "University of Dhaka"
+          ],
+          "papers": [
+            "https://openalex.org/W3168015993"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5042636851",
+          "name": "Khandaker Tanvir Hossain",
+          "country_code": "BD",
+          "institutions": [
+            "Jagannath University"
+          ],
+          "papers": [
+            "https://openalex.org/W4412587813"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5013998247",
+          "name": "Laboni Banik",
+          "country_code": "BD",
+          "institutions": [
+            "North South University"
+          ],
+          "papers": [
+            "https://openalex.org/W3009799203"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5037822254",
+          "name": "Mahatub Khan Badhon",
+          "country_code": "BD",
+          "institutions": [
+            "University of Dhaka"
+          ],
+          "papers": [
+            "https://openalex.org/W4282842533"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5100784164",
+          "name": "Md Mehedi Hasan",
+          "country_code": "BD",
+          "institutions": [
+            "University of Dhaka"
+          ],
+          "papers": [
+            "https://openalex.org/W3168015993"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5115424511",
+          "name": "Md. Limon Sardar",
+          "country_code": "BD",
+          "institutions": [
+            "Jagannath University"
+          ],
+          "papers": [
+            "https://openalex.org/W4405348770"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5088175749",
+          "name": "Md. Masudur Rahman",
+          "country_code": "BD",
+          "institutions": [
+            "University of Dhaka"
+          ],
+          "papers": [
+            "https://openalex.org/W3168015993"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5065180424",
+          "name": "Md. Mehedi Hasan Saddam",
+          "country_code": "BD",
+          "institutions": [
+            "Jagannath University"
+          ],
+          "papers": [
+            "https://openalex.org/W4412587813"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5100615015",
+          "name": "Md. Mizanur Rahman",
+          "country_code": "BD",
+          "institutions": [
+            "Chittagong Medical College"
+          ],
+          "papers": [
+            "https://openalex.org/W4292582807"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5042078759",
+          "name": "Md. Shaddam Hossain Bagmar",
+          "country_code": "BD",
+          "institutions": [
+            "University of Dhaka"
+          ],
+          "papers": [
+            "https://openalex.org/W3009799203"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5119049802",
+          "name": "Md.Ashikul Islam Rony",
+          "country_code": "BD",
+          "institutions": [
+            "Bangladesh University of Professionals"
+          ],
+          "papers": [
+            "https://openalex.org/W4412587813"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5103592418",
+          "name": "Mehedi Hasan",
+          "country_code": "BD",
+          "institutions": [
+            "University of Dhaka"
+          ],
+          "papers": [
+            "https://openalex.org/W2197960552"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5101413743",
+          "name": "Mehedi Hasan",
+          "country_code": "BD",
+          "institutions": [
+            "University of Dhaka"
+          ],
+          "papers": [
+            "https://openalex.org/W4403154302"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5058870879",
+          "name": "Mohammad Abdul Wahed Chowdhury",
+          "country_code": "BD",
+          "institutions": [
+            "Chittagong Medical College",
+            "University of Chittagong"
+          ],
+          "papers": [
+            "https://openalex.org/W4292582807"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5064591326",
+          "name": "Mohammad Arfar Razi",
+          "country_code": "BD",
+          "institutions": [],
+          "papers": [
+            "https://openalex.org/W3009799203",
+            "https://openalex.org/W3168015993"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5101918295",
+          "name": "Mohammed Noman",
+          "country_code": "BD",
+          "institutions": [
+            "Chittagong Medical College"
+          ],
+          "papers": [
+            "https://openalex.org/W4292582807"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5062311862",
+          "name": "Monojit Saha",
+          "country_code": "BD",
+          "institutions": [
+            "University of Dhaka"
+          ],
+          "papers": [
+            "https://openalex.org/W3106655698"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5052782038",
+          "name": "Mossammat Papia",
+          "country_code": "BD",
+          "institutions": [
+            "University of Dhaka"
+          ],
+          "papers": [
+            "https://openalex.org/W2197960552",
+            "https://openalex.org/W3009799203",
+            "https://openalex.org/W3168015993"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5081945834",
+          "name": "Muhammad Al-Amin Hoque",
+          "country_code": "BD",
+          "institutions": [
+            "Jagannath University"
+          ],
+          "papers": [
+            "https://openalex.org/W2959337681",
+            "https://openalex.org/W2963673073",
+            "https://openalex.org/W3168015993",
+            "https://openalex.org/W4403154302",
+            "https://openalex.org/W4405348770",
+            "https://openalex.org/W4415120205"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5085083471",
+          "name": "Naser Ahmed",
+          "country_code": "BD",
+          "institutions": [
+            "Jagannath University"
+          ],
+          "papers": [
+            "https://openalex.org/W2959337681",
+            "https://openalex.org/W2963673073",
+            "https://openalex.org/W3168015993"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5044046397",
+          "name": "Nasrin Rubaiya",
+          "country_code": "BD",
+          "institutions": [
+            "Bangladesh University of Engineering and Technology",
+            "Dhaka University of Engineering & Technology"
+          ],
+          "papers": [
+            "https://openalex.org/W3106655698"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5089196635",
+          "name": "Nusrat Jahan Sumaiya",
+          "country_code": "BD",
+          "institutions": [],
+          "papers": [
+            "https://openalex.org/W4282842533",
+            "https://openalex.org/W4403154302"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5064337878",
+          "name": "Riffat Mahmood",
+          "country_code": "BD",
+          "institutions": [
+            "Jagannath University"
+          ],
+          "papers": [
+            "https://openalex.org/W4415466794"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5102721742",
+          "name": "Sakhawat Hossain",
+          "country_code": "BD",
+          "institutions": [
+            "Jagannath University"
+          ],
+          "papers": [
+            "https://openalex.org/W3168015993"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5015140216",
+          "name": "Sharif A. Mukul",
+          "country_code": "BD",
+          "institutions": [
+            "United International University"
+          ],
+          "papers": [
+            "https://openalex.org/W4405348770"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5037789635",
+          "name": "Tharek Abd Rahman",
+          "country_code": "BD",
+          "institutions": [
+            "Jagannath University"
+          ],
+          "papers": [
+            "https://openalex.org/W4415120205"
+          ]
+        }
+      ]
+    },
+    {
+      "country_code": "BE",
+      "count": 1,
+      "collaborators": [
+        {
+          "author_id": "https://openalex.org/A5086272585",
+          "name": "Ratan Chandra Bhowmick",
+          "country_code": "BE",
+          "institutions": [
+            "Vrije Universiteit Brussel"
+          ],
+          "papers": [
+            "https://openalex.org/W4412587813"
+          ]
+        }
+      ]
+    },
+    {
+      "country_code": "CA",
+      "count": 1,
+      "collaborators": [
+        {
+          "author_id": "https://openalex.org/A5042078759",
+          "name": "Md. Shaddam Hossain Bagmar",
+          "country_code": "CA",
+          "institutions": [
+            "University of Calgary"
+          ],
+          "papers": [
+            "https://openalex.org/W2883925956",
+            "https://openalex.org/W3009799203"
+          ]
+        }
+      ]
+    },
+    {
+      "country_code": "CL",
+      "count": 1,
+      "collaborators": [
+        {
+          "author_id": "https://openalex.org/A5024397168",
+          "name": "Jeremy Anbleyth‐Evans",
+          "country_code": "CL",
+          "institutions": [
+            "Universidad de Los Lagos"
+          ],
+          "papers": [
+            "https://openalex.org/W4385492079"
+          ]
+        }
+      ]
+    },
+    {
+      "country_code": "CN",
+      "count": 2,
+      "collaborators": [
+        {
+          "author_id": "https://openalex.org/A5100425751",
+          "name": "Li Zhang",
+          "country_code": "CN",
+          "institutions": [
+            "Aerospace Information Research Institute",
+            "Chinese Academy of Sciences"
+          ],
+          "papers": [
+            "https://openalex.org/W4415466794"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5064337878",
+          "name": "Riffat Mahmood",
+          "country_code": "CN",
+          "institutions": [
+            "Aerospace Information Research Institute",
+            "Chinese Academy of Sciences"
+          ],
+          "papers": [
+            "https://openalex.org/W4415466794"
+          ]
+        }
+      ]
+    },
+    {
+      "country_code": "CO",
+      "count": 1,
+      "collaborators": [
+        {
+          "author_id": "https://openalex.org/A5063948029",
+          "name": "Jan Christian Otto Rehder Ocampo",
+          "country_code": "CO",
+          "institutions": [
+            "Pontificia Universidad Javeriana"
+          ],
+          "papers": [
+            "https://openalex.org/W3168015993"
+          ]
+        }
+      ]
+    },
+    {
+      "country_code": "DE",
+      "count": 1,
+      "collaborators": [
+        {
+          "author_id": "https://openalex.org/A5031571445",
+          "name": "Johannes Müller",
+          "country_code": "DE",
+          "institutions": [
+            "Humboldt-Universität zu Berlin",
+            "Museum für Naturkunde Berlin"
+          ],
+          "papers": [
+            "https://openalex.org/W4292582807"
+          ]
+        }
+      ]
+    },
+    {
+      "country_code": "ES",
+      "count": 5,
+      "collaborators": [
+        {
+          "author_id": "https://openalex.org/A5067551851",
+          "name": "Carolina Martí",
+          "country_code": "ES",
+          "institutions": [
+            "Universitat de Girona"
+          ],
+          "papers": [
+            "https://openalex.org/W4385492079",
+            "https://openalex.org/W4405079407"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5041244651",
+          "name": "Daniel Depellegrin",
+          "country_code": "ES",
+          "institutions": [
+            "IHCantabria - Instituto de Hidráulica Ambiental de la Universidad de Cantabria",
+            "Universitat de Girona"
+          ],
+          "papers": [
+            "https://openalex.org/W4282842533",
+            "https://openalex.org/W4285265181",
+            "https://openalex.org/W4385492079",
+            "https://openalex.org/W4403154302",
+            "https://openalex.org/W4405079407"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5037752292",
+          "name": "Javier García Sanabria",
+          "country_code": "ES",
+          "institutions": [
+            "Universidad de Cádiz"
+          ],
+          "papers": [
+            "https://openalex.org/W4405079407"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5074532156",
+          "name": "Pablo Fraile Jurado",
+          "country_code": "ES",
+          "institutions": [
+            "Universidad de Sevilla"
+          ],
+          "papers": [
+            "https://openalex.org/W3168015993"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5024370454",
+          "name": "Sara Varela",
+          "country_code": "ES",
+          "institutions": [
+            "Universidade de Vigo"
+          ],
+          "papers": [
+            "https://openalex.org/W4292582807"
+          ]
+        }
+      ]
+    },
+    {
+      "country_code": "GB",
+      "count": 3,
+      "collaborators": [
+        {
+          "author_id": "https://openalex.org/A5041244651",
+          "name": "Daniel Depellegrin",
+          "country_code": "GB",
+          "institutions": [
+            "University of Exeter"
+          ],
+          "papers": [
+            "https://openalex.org/W2974338229"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5024397168",
+          "name": "Jeremy Anbleyth‐Evans",
+          "country_code": "GB",
+          "institutions": [
+            "University of Aberdeen"
+          ],
+          "papers": [
+            "https://openalex.org/W4385492079"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5043144350",
+          "name": "Sayam U. Chowdhury",
+          "country_code": "GB",
+          "institutions": [
+            "University of Cambridge"
+          ],
+          "papers": [
+            "https://openalex.org/W4282842533"
+          ]
+        }
+      ]
+    },
+    {
+      "country_code": "IT",
+      "count": 4,
+      "collaborators": [
+        {
+          "author_id": "https://openalex.org/A5089477531",
+          "name": "Lucia Bongiorni",
+          "country_code": "IT",
+          "institutions": [
+            "Istituto di Scienze Marine del Consiglio Nazionale delle Ricerche",
+            "National Research Council"
+          ],
+          "papers": [
+            "https://openalex.org/W4385492079"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5052428689",
+          "name": "Maurizio Ambrosino",
+          "country_code": "IT",
+          "institutions": [
+            "University of Sannio"
+          ],
+          "papers": [
+            "https://openalex.org/W4403154302",
+            "https://openalex.org/W4405079407"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5021134652",
+          "name": "Md. Salauddin",
+          "country_code": "IT",
+          "institutions": [
+            "Food and Agriculture Organization of the United Nations"
+          ],
+          "papers": [
+            "https://openalex.org/W4412587813"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5001262052",
+          "name": "Stefano Menegon",
+          "country_code": "IT",
+          "institutions": [
+            "Istituto di Scienze Marine del Consiglio Nazionale delle Ricerche",
+            "National Research Council"
+          ],
+          "papers": [
+            "https://openalex.org/W2974338229",
+            "https://openalex.org/W4385492079"
+          ]
+        }
+      ]
+    },
+    {
+      "country_code": "JP",
+      "count": 1,
+      "collaborators": [
+        {
+          "author_id": "https://openalex.org/A5042040199",
+          "name": "Santa Pandit",
+          "country_code": "JP",
+          "institutions": [
+            "United Nations University Institute for the Advanced Study of Sustainability"
+          ],
+          "papers": [
+            "https://openalex.org/W3009799203",
+            "https://openalex.org/W3106655698",
+            "https://openalex.org/W3168015993"
+          ]
+        }
+      ]
+    },
+    {
+      "country_code": "KR",
+      "count": 1,
+      "collaborators": [
+        {
+          "author_id": "https://openalex.org/A5059040421",
+          "name": "Biswajeet Pradhan",
+          "country_code": "KR",
+          "institutions": [
+            "Sejong University"
+          ],
+          "papers": [
+            "https://openalex.org/W2959337681",
+            "https://openalex.org/W2963673073"
+          ]
+        }
+      ]
+    },
+    {
+      "country_code": "LT",
+      "count": 1,
+      "collaborators": [
+        {
+          "author_id": "https://openalex.org/A5009788094",
+          "name": "Ieva Misiūnė",
+          "country_code": "LT",
+          "institutions": [
+            "Vilnius University"
+          ],
+          "papers": [
+            "https://openalex.org/W2974338229",
+            "https://openalex.org/W4403154302"
+          ]
+        }
+      ]
+    },
+    {
+      "country_code": "NL",
+      "count": 1,
+      "collaborators": [
+        {
+          "author_id": "https://openalex.org/A5087262713",
+          "name": "Laura Florentina Gusatu",
+          "country_code": "NL",
+          "institutions": [
+            "University of Groningen"
+          ],
+          "papers": [
+            "https://openalex.org/W2974338229"
+          ]
+        }
+      ]
+    },
+    {
+      "country_code": "US",
+      "count": 17,
+      "collaborators": [
+        {
+          "author_id": "https://openalex.org/A5160594854",
+          "name": "A.H.M. Mainul Islam",
+          "country_code": "US",
+          "institutions": [
+            "University of Iowa"
+          ],
+          "papers": [
+            "https://openalex.org/W7225223847"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5044793529",
+          "name": "Al Emran",
+          "country_code": "US",
+          "institutions": [
+            "Auburn University"
+          ],
+          "papers": [
+            "https://openalex.org/W2883925956"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5015217184",
+          "name": "Basant Awasthi",
+          "country_code": "US",
+          "institutions": [
+            "Louisiana State University"
+          ],
+          "papers": [
+            "https://openalex.org/W7225223847"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5103680972",
+          "name": "Chandana Mitra",
+          "country_code": "US",
+          "institutions": [
+            "Auburn University"
+          ],
+          "papers": [
+            "https://openalex.org/W2883925956"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5037822254",
+          "name": "Mahatub Khan Badhon",
+          "country_code": "US",
+          "institutions": [
+            "Virginia Tech"
+          ],
+          "papers": [
+            "https://openalex.org/W4282842533"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5108007261",
+          "name": "Md Belal Hossain",
+          "country_code": "US",
+          "institutions": [
+            "Oklahoma State University"
+          ],
+          "papers": [
+            "https://openalex.org/W4415466794"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5116231880",
+          "name": "Md Nabid Hashar",
+          "country_code": "US",
+          "institutions": [
+            "Louisiana State University"
+          ],
+          "papers": [
+            "https://openalex.org/W7225223847"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5051378325",
+          "name": "Md. Shamsudduha Sami",
+          "country_code": "US",
+          "institutions": [
+            "University of Florida"
+          ],
+          "papers": [
+            "https://openalex.org/W4405348770"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5071907613",
+          "name": "Mizbah Ahmed Sresto",
+          "country_code": "US",
+          "institutions": [
+            "Louisiana State University"
+          ],
+          "papers": [
+            "https://openalex.org/W7225223847"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5062311862",
+          "name": "Monojit Saha",
+          "country_code": "US",
+          "institutions": [
+            "Goddard Space Flight Center",
+            "University of Maryland, College Park"
+          ],
+          "papers": [
+            "https://openalex.org/W4403154302"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5159512378",
+          "name": "Sanzida Rahman Setu",
+          "country_code": "US",
+          "institutions": [],
+          "papers": [
+            "https://openalex.org/W7225223847"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5015140216",
+          "name": "Sharif A. Mukul",
+          "country_code": "US",
+          "institutions": [
+            "Florida International University"
+          ],
+          "papers": [
+            "https://openalex.org/W4405348770"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5160644037",
+          "name": "Sharmin Siddika",
+          "country_code": "US",
+          "institutions": [
+            "Louisiana State University"
+          ],
+          "papers": [
+            "https://openalex.org/W7225223847"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5160570167",
+          "name": "Sourav Saha",
+          "country_code": "US",
+          "institutions": [
+            "Louisiana State University"
+          ],
+          "papers": [
+            "https://openalex.org/W7225223847"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5144277013",
+          "name": "Tanvir Hossain",
+          "country_code": "US",
+          "institutions": [
+            "Louisiana State University"
+          ],
+          "papers": [
+            "https://openalex.org/W7225223847"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5160645715",
+          "name": "Xuelian Meng",
+          "country_code": "US",
+          "institutions": [
+            "Louisiana State University"
+          ],
+          "papers": [
+            "https://openalex.org/W7225223847"
+          ]
+        },
+        {
+          "author_id": "https://openalex.org/A5047880666",
+          "name": "Zuhayr Shahid Ishmam",
+          "country_code": "US",
+          "institutions": [
+            "University at Albany, State University of New York"
+          ],
+          "papers": [
+            "https://openalex.org/W7225223847"
+          ]
+        }
+      ]
+    },
+    {
+      "country_code": "ZA",
+      "count": 1,
+      "collaborators": [
+        {
+          "author_id": "https://openalex.org/A5085346745",
+          "name": "Timothy J. Dube",
+          "country_code": "ZA",
+          "institutions": [
+            "University of the Western Cape"
+          ],
+          "papers": [
+            "https://openalex.org/W3009799203"
+          ]
+        }
+      ]
+    }
+  ],
+  "publications": [
+    {
+      "title": "Examining the nexus between land surface temperature and urban growth in Chattogram Metropolitan Area of Bangladesh using long term Landsat series data",
+      "year": "2020",
+      "doi": "https://doi.org/10.1016/j.uclim.2020.100593",
+      "openalex_id": "https://openalex.org/W3009799203"
+    },
+    {
+      "title": "Tropical cyclone risk assessment using geospatial techniques for the eastern coastal region of Bangladesh",
+      "year": "2019",
+      "doi": "https://doi.org/10.1016/j.scitotenv.2019.07.132",
+      "openalex_id": "https://openalex.org/W2959337681"
+    },
+    {
+      "title": "Assessment of coastal vulnerability to multi-hazardous events using geospatial techniques along the eastern coast of Bangladesh",
+      "year": "2019",
+      "doi": "https://doi.org/10.1016/j.ocecoaman.2019.104898",
+      "openalex_id": "https://openalex.org/W2963673073"
+    },
+    {
+      "title": "Monitoring and prediction of land use/land cover change using the integration of Markov chain model and cellular automation in the Southeastern Tertiary Hilly Area of Bangladesh",
+      "year": "2015",
+      "doi": null,
+      "openalex_id": "https://openalex.org/W2197960552"
+    },
+    {
+      "title": "Geospatial analysis of COVID-19 lockdown effects on air quality in the south and southeast Asian region",
+      "year": "2020",
+      "doi": "https://doi.org/10.1016/j.scitotenv.2020.144009",
+      "openalex_id": "https://openalex.org/W3106655698"
+    },
+    {
+      "title": "Assessing marine ecosystem services richness and exposure to anthropogenic threats in small sea areas: A case study for the Lithuanian sea space",
+      "year": "2020",
+      "doi": "https://doi.org/10.1016/j.ecolind.2019.105730",
+      "openalex_id": "https://openalex.org/W2974338229"
+    },
+    {
+      "title": "Assessing topographic controls on vegetation characteristics in Chittagong Hill Tracts (CHT) from remotely sensed data",
+      "year": "2018",
+      "doi": "https://doi.org/10.1016/j.rsase.2018.07.005",
+      "openalex_id": "https://openalex.org/W2883925956"
+    },
+    {
+      "title": "Coastal erosion risk assessment in the dynamic estuary: The Meghna estuary case of Bangladesh coast",
+      "year": "2021",
+      "doi": "https://doi.org/10.1016/j.ijdrr.2021.102364",
+      "openalex_id": "https://openalex.org/W3168015993"
+    },
+    {
+      "title": "Shoreline dynamics in response to sea-level changes on the eastern coast of Bangladesh",
+      "year": "2025",
+      "doi": "https://doi.org/10.1007/s10661-025-14375-x",
+      "openalex_id": "https://openalex.org/W4412587813"
+    },
+    {
+      "title": "Development and analysis of a geospatial database for maritime spatial planning in Bangladesh",
+      "year": "2022",
+      "doi": "https://doi.org/10.1016/j.jenvman.2022.115495",
+      "openalex_id": "https://openalex.org/W4282842533"
+    },
+    {
+      "title": "Favourable climatic niche in low elevations outside the flood zone characterises the distribution pattern of venomous snakes in Bangladesh",
+      "year": "2022",
+      "doi": "https://doi.org/10.1017/s0266467422000359",
+      "openalex_id": "https://openalex.org/W4292582807"
+    },
+    {
+      "title": "Mapping tropical cyclone risks in coastal Bangladesh: An integrated geospatial approach",
+      "year": "2025",
+      "doi": "https://doi.org/10.1007/s41748-024-00547-1",
+      "openalex_id": "https://openalex.org/W4405348770"
+    },
+    {
+      "title": "Risk-based analysis of recreational ecosystem services supply and demand in beach areas of the Adriatic Sea",
+      "year": "2023",
+      "doi": "https://doi.org/10.1016/j.ocecoaman.2023.106725",
+      "openalex_id": "https://openalex.org/W4385492079"
+    },
+    {
+      "title": "Multi-pressure based environmental vulnerability assessment in a coastal area of Bangladesh: a case study on Cox’s Bazar",
+      "year": "2024",
+      "doi": "https://doi.org/10.1016/j.geomat.2024.100030",
+      "openalex_id": "https://openalex.org/W4403154302"
+    },
+    {
+      "title": "More robust offshore wind energy planning through model ensembling",
+      "year": "2024",
+      "doi": "https://doi.org/10.1038/s44183-024-00080-8",
+      "openalex_id": "https://openalex.org/W4405079407"
+    },
+    {
+      "title": "Exposure of Coastal Ecosystem Services to Natural Hazards in the Bangladesh Coast",
+      "year": "2022",
+      "doi": "https://doi.org/10.1007/978-3-031-01980-7_29",
+      "openalex_id": "https://openalex.org/W4285265181"
+    },
+    {
+      "title": "Assessment of coastal vulnerability in the era of sea level rise along the coast of Bangladesh",
+      "year": "2025",
+      "doi": "https://doi.org/10.1007/s11069-025-07724-z",
+      "openalex_id": "https://openalex.org/W4415466794"
+    },
+    {
+      "title": "Spatiotemporal distribution of cyclone-induced casualties in coastal Bangladesh (1970–2021): a comprehensive assessment",
+      "year": "2025",
+      "doi": "https://doi.org/10.1007/s41324-025-00649-6",
+      "openalex_id": "https://openalex.org/W4415120205"
+    },
+    {
+      "title": "Integrating machine learning and remote sensing for comprehensive drought modeling in Louisiana, USA",
+      "year": "2026",
+      "doi": "https://doi.org/10.1016/j.scitotenv.2026.182386",
+      "openalex_id": "https://openalex.org/W7225223847"
+    }
+  ]
+}

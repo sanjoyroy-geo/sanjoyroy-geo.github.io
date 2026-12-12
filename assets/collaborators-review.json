@@ -1,0 +1,160 @@
+[
+  {
+    "title": "Monitoring and prediction of land use/land cover change using the integration of Markov chain model and cellular automation in the Southeastern Tertiary Hilly Area of Bangladesh",
+    "name": "Kaniz Farzana",
+    "reason": "Missing author ID"
+  },
+  {
+    "title": "Monitoring shoreline dynamics using landsat and hydrological data: A case study of Sandwip Island of Bangladesh",
+    "year": "2016",
+    "reason": "No unique high-confidence match",
+    "candidates": [
+      {
+        "id": "https://openalex.org/W4413475208",
+        "title": "Spatiotemporal Assessment of Erosion-Accretion Dynamics and Morphological Evolution of Sandwip Island, Bangladesh"
+      },
+      {
+        "id": "https://openalex.org/W4318777625",
+        "title": "Shoreline Dynamics Assessment of Moheshkhali Island of Bangladesh using Integrated GIS-DSAS Techniques"
+      },
+      {
+        "id": "https://openalex.org/W7161840653",
+        "title": "Geospatial and Community Integrated Assessment of Land Use Transitions and Ecosystem Service Trade‐Offs on Sandwip Island, Bangladesh"
+      }
+    ]
+  },
+  {
+    "title": "Development and analysis of a geospatial database for maritime spatial planning in Bangladesh",
+    "name": "Md Sakhawat Hossain",
+    "reason": "Missing author ID"
+  },
+  {
+    "title": "Lessons learnt and best practices of managing coastal risk from local communities’ perspectives: technical report",
+    "year": "2021",
+    "reason": "No unique high-confidence match",
+    "candidates": [
+      {
+        "id": "https://openalex.org/W2330923152",
+        "title": "Lessons learnt from adaptation planning in four deltas and coastal cities"
+      },
+      {
+        "id": "https://openalex.org/W2807505798",
+        "title": "Managing flood disasters on the built environment in the rural communities of Zimbabwe: Lessons learnt"
+      },
+      {
+        "id": "https://openalex.org/W3097809584",
+        "title": "Participatory Epidemiology: Principles, Practice, Utility, and Lessons Learnt"
+      }
+    ]
+  },
+  {
+    "title": "Dhaka's deadly air: What we know and what we can do",
+    "year": "2025",
+    "reason": "No unique high-confidence match",
+    "candidates": [
+      {
+        "id": "https://openalex.org/W2034980234",
+        "title": "Possible Causes & Solutions of Traffic Jam and Their Impact on the Economy of Dhaka City"
+      },
+      {
+        "id": "https://openalex.org/W4318618541",
+        "title": "Leaning forward: What can be"
+      },
+      {
+        "id": "https://openalex.org/W2919456009",
+        "title": "Chemical Contaminants and Pollutants in the Measurable Life of Dhaka City"
+      }
+    ]
+  },
+  {
+    "title": "Trees are Dhaka’s saviours",
+    "year": "2024",
+    "reason": "No unique high-confidence match",
+    "candidates": [
+      {
+        "id": "https://openalex.org/W2889589470",
+        "title": "Tree Without Roots, An Archaic of Majeed as an Extremist and a Colonialist"
+      },
+      {
+        "id": "https://openalex.org/W1853662151",
+        "title": "'The Apple Must Fall Far From the Tree'. A Case Study of an Educational School Intervention in Lyari: An Urban Slum in Pakistan."
+      },
+      {
+        "id": "https://openalex.org/W4390557996",
+        "title": "Mohammad A. Quayum and Md. Mahmudul Hasan, Bangladeshi Literature in English: A Critical Anthology"
+      }
+    ]
+  },
+  {
+    "title": "Mangrove forests: Nature's frontier between life and loss",
+    "year": "2022",
+    "reason": "No unique high-confidence match",
+    "candidates": [
+      {
+        "id": "https://openalex.org/W3135095147",
+        "title": "Future carbon emissions from global mangrove forest loss"
+      },
+      {
+        "id": "https://openalex.org/W3096019581",
+        "title": "Ecosystem services and disservices of mangrove forests and salt marshes"
+      },
+      {
+        "id": "https://openalex.org/W4401400984",
+        "title": "Mangrove ecology guiding the use of mangroves as nature‐based solutions"
+      }
+    ]
+  },
+  {
+    "title": "Tackling the pandemic by geospatial mapping",
+    "year": "2020",
+    "reason": "No unique high-confidence match",
+    "candidates": [
+      {
+        "id": "https://openalex.org/W3108908728",
+        "title": "A critical review of emerging technologies for tackling COVID ‐19 pandemic"
+      },
+      {
+        "id": "https://openalex.org/W3035398843",
+        "title": "Geospatial Spread of the COVID-19 Pandemic in Mexico"
+      },
+      {
+        "id": "https://openalex.org/W3171773352",
+        "title": "The Role and Value of Geospatial Information and Technology in a Pandemic"
+      }
+    ]
+  },
+  {
+    "title": "Suspended Sediment Estimation and Siltation in the Bay of Bengal Using Geo-spatial Techniques",
+    "year": "2016",
+    "reason": "No unique high-confidence match",
+    "candidates": [
+      {
+        "id": "https://openalex.org/W3106722027",
+        "title": "Modeling the spatial pattern of sediment flow in lower Hugli estuary, West Bengal, India by quantifying suspended sediment concentration (SSC) and depth conditions using geoinformatics"
+      },
+      {
+        "id": "https://openalex.org/W3198660942",
+        "title": "Spatial distribution of trace elements in surface sediments of Hooghly (Ganges) river estuary in West Bengal, India"
+      },
+      {
+        "id": "https://openalex.org/W1893355407",
+        "title": "Studies on Copepods from the EEZ of India-Bay of Bengal and Andaman Sea"
+      }
+    ]
+  },
+  {
+    "title": "Thesis Title Supporting Multiscale Maritime Governance through Maritime Spatial Planning Relevant Data and Assessment Techniques in the Adriatic-Ionian Macro-Region",
+    "year": "",
+    "reason": "No unique high-confidence match",
+    "candidates": [
+      {
+        "id": "https://openalex.org/W4406347571",
+        "title": "Reply on RC2"
+      },
+      {
+        "id": "https://openalex.org/W4406347493",
+        "title": "Reply on RC1"
+      }
+    ]
+  }
+]

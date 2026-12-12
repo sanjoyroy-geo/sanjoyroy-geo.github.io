@@ -382,6 +382,10 @@ body.dark .collab-marker span{background:radial-gradient(circle at 32% 25%,#369e
 @media(max-width:820px){#collab-map{height:clamp(230px,55vw,330px);flex:none}}
 
 /* Editorial photo album */
+#gallery .album-stage{width:100%;margin:0}
+#gallery .album-dots{scrollbar-width:thin;scrollbar-color:var(--muted) transparent}
+#gallery [hidden]{display:none!important}
+
 #gallery .album{padding:0;overflow:hidden;border-radius:16px;box-shadow:0 12px 35px #0002}
 #gallery .album-stage{display:grid;isolation:isolate;position:relative;aspect-ratio:2.15;grid-template-rows:minmax(0,1fr);min-height:240px;max-height:480px;background:#10232e;overflow:hidden}
 #gallery .album-backdrop{position:absolute;inset:-25px;width:calc(100% + 50px);height:calc(100% + 50px);object-fit:cover;filter:blur(32px) brightness(.48) saturate(.85);opacity:.85;z-index:-1}
@@ -628,6 +632,7 @@ body.dark .collab-marker span{background:radial-gradient(circle at 32% 25%,#369e
 <div class="eyebrow">05 / Instruments &amp; methods</div>
 <h2>Research tools &amp; equipment</h2>
 </div>
+<p>Platforms, sensors and field instruments for collecting high-resolution geospatial and environmental data.</p>
 </div>
 <div class="equipment-grid" id="equipment-grid">
 </div>
@@ -744,7 +749,7 @@ body.dark .collab-marker span{background:radial-gradient(circle at 32% 25%,#369e
 <div class="eyebrow">08 / In the field</div>
 <h2>Photo album</h2>
 </div>
-<p>A visual record of fieldwork, research presentations and academic life.</p>
+<p>Fieldwork, research presentations and academic life.</p>
 </div>
 <div class="card album" id="album" role="region" aria-roledescription="carousel" aria-label="Research photo album">
 <div class="album-stage">
@@ -780,6 +785,7 @@ body.dark .collab-marker span{background:radial-gradient(circle at 32% 25%,#369e
 <div id="album-dots" class="album-dots" aria-label="Choose photograph" hidden>
 </div>
 </div>
+<p id="gallery-note" class="note">A visual record of fieldwork, research presentations and academic life.</p>
 </section>
 </div>
 <section class="contact" id="contact">
@@ -837,6 +843,8 @@ const menu=$('#menu-toggle'),nav=$('#navlinks');function closeMenu(){nav.classLi
 const drawings={drone:'<path d="M22 30h20l5 12H17zM10 15l16 13m28-13L38 28M10 49l14-10m30 10L40 39"/><circle cx="10" cy="15" r="6"/><circle cx="54" cy="15" r="6"/><circle cx="10" cy="49" r="6"/><circle cx="54" cy="49" r="6"/>',camera:'<rect x="9" y="19" width="46" height="31" rx="5"/><path d="M20 19l4-8h16l4 8"/><circle cx="32" cy="34" r="11"/><circle cx="48" cy="25" r="2"/>',rtk:'<path d="M32 20v37M20 57h24M24 20h16v-8H24zM20 7q12-8 24 0M25 3q7-4 14 0M21 57l11-20 11 20"/>',target:'<rect x="9" y="9" width="46" height="46" rx="3"/><path d="M9 32h46M32 9v46"/><circle cx="32" cy="32" r="14"/>',field:'<path d="M12 49l16-29 24 10-16 29zM18 38l24 10M24 28l24 10M24 54l16-29"/>',panel:'<rect x="9" y="12" width="46" height="40" rx="3"/><path d="M9 25h46M9 39h46M24 12v40M40 12v40"/>'};for(const item of window.EQUIPMENT||[]){const card=document.createElement('article');card.className='card equipment-card';card.innerHTML=`<div class="equipment-media"><div class="equipment-placeholder"><svg viewBox="0 0 64 64" aria-hidden="true">${drawings[item.icon]||drawings.camera}</svg><span>Equipment photo</span></div></div><div class="equipment-content"><div class="meta">${esc(item.category)}</div><h3>${esc(item.title)}</h3><p>${esc(item.description)}</p></div>`;if(/^assets\/equipment\/[a-zA-Z0-9_.-]+$/.test(item.src||'')){const img=document.createElement('img');img.alt=item.alt||item.title;img.loading='lazy';img.addEventListener('error',()=>img.remove());img.src=item.src;card.querySelector('.equipment-media').append(img)}$('#equipment-grid').append(card)}
 
 
+</script>
+<script>
 // Photo album: only display real, successfully loaded images.
 (()=>{const el=id=>document.getElementById(id), stage=el('album'), image=el('album-image'), placeholder=el('album-placeholder'), controls=el('album-controls'), dots=el('album-dots'), toggle=el('album-toggle');
 const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');let playing=!reduced.matches, slides=[],index=0,timer=null,hover=false,focusWithin=false;
@@ -848,8 +856,11 @@ function show(i){if(!slides.length)return;index=(i+slides.length)%slides.length;
 function move(i){show(i);schedule()}
 el('album-prev').addEventListener('click',()=>move(index-1));el('album-next').addEventListener('click',()=>move(index+1));toggle.addEventListener('click',()=>{playing=!playing;sync();schedule()});stage.addEventListener('mouseenter',()=>{hover=true;schedule()});stage.addEventListener('mouseleave',()=>{hover=false;schedule()});stage.addEventListener('focusin',()=>{focusWithin=true;schedule()});stage.addEventListener('focusout',e=>{if(!stage.contains(e.relatedTarget)){focusWithin=false;schedule()}});document.addEventListener('visibilitychange',schedule);reduced.addEventListener('change',e=>{if(e.matches)playing=false;sync();schedule()});
 function verify(photo){return new Promise(resolve=>{const probe=new Image();let settled=false;const finish=v=>{if(!settled){settled=true;clearTimeout(timeout);resolve(v)}};const timeout=setTimeout(()=>finish(null),8000);probe.onload=()=>finish({...photo,loadedSrc:probe.src});probe.onerror=()=>{if(photo.fallback&&probe.getAttribute('src')!==photo.fallback)probe.src=photo.fallback;else finish(null)};probe.src=photo.src})}
-const initial = [...configured];
-Promise.all(initial.map(verify)).then(results=>{slides=results.filter(Boolean);if(!slides.length)return;controls.hidden=slides.length<2;dots.hidden=slides.length<2;progress.hidden=slides.length<2;if(slides.length>1)slides.forEach((p,i)=>{const b=document.createElement('button');b.type='button';b.className='album-dot';b.setAttribute('aria-label',`Show photograph ${i+1}: ${p.title||'Research photograph'}`);const thumb=document.createElement('img');thumb.src=p.loadedSrc;thumb.alt='';thumb.loading='lazy';b.appendChild(thumb);b.addEventListener('click',()=>move(i));dots.appendChild(b)});sync();show(0);schedule()});
+const configured = (Array.isArray(window.GALLERY) ? window.GALLERY : []).filter(
+  p => p && typeof p.src === 'string' && /^assets\/gallery\/[a-zA-Z0-9_.-]+$/.test(p.src)
+);
+const initial = [...new Map(configured.map(p => [p.src, p])).values()];
+Promise.all(initial.map(verify)).then(results=>{slides=results.filter(Boolean);if(!slides.length){placeholder.querySelector("span").textContent="No album photographs could be loaded. Please check assets/gallery.js and image paths.";return;}controls.hidden=slides.length<2;dots.hidden=slides.length<2;progress.hidden=slides.length<2;if(slides.length>1)slides.forEach((p,i)=>{const b=document.createElement('button');b.type='button';b.className='album-dot';b.setAttribute('aria-label',`Show photograph ${i+1}: ${p.title||'Research photograph'}`);const thumb=document.createElement('img');thumb.src=p.loadedSrc;thumb.alt='';thumb.loading='lazy';b.appendChild(thumb);b.addEventListener('click',()=>move(i));dots.appendChild(b)});sync();show(0);schedule()});
 })();
 
 if(cfg.autoCitations!==false)refreshCounts();

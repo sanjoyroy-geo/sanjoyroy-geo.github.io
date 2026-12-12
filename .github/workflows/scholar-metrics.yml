@@ -1,0 +1,101 @@
+
+name: Update Google Scholar metrics
+
+on:
+  schedule:
+    - cron: '27 12 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scholar-metrics
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Retrieve Google Scholar metrics
+        env:
+          SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
+        run: |
+          python - <<'PYCODE'
+          import json, os, re, urllib.parse, urllib.request
+          from pathlib import Path
+          from datetime import datetime, timezone
+
+          key = os.environ.get('SERPAPI_API_KEY')
+
+          if not key:
+              raise SystemExit('Set the SERPAPI_API_KEY repository secret first.')
+
+          config = Path('assets/profile-config.js').read_text(encoding='utf-8')
+          match = re.search(r"\bscholar\s*:\s*['\"]([^'\"]+)['\"]", config)
+
+          if not match:
+              raise SystemExit('Set the Google Scholar profile URL.')
+
+          profile = urllib.parse.urlparse(match.group(1))
+          author_id = urllib.parse.parse_qs(profile.query).get('user', [''])[0]
+
+          if profile.hostname != 'scholar.google.com' or not re.fullmatch(r'[A-Za-z0-9_-]+', author_id):
+              raise SystemExit('Invalid Google Scholar profile URL.')
+
+          params = urllib.parse.urlencode({
+              'engine': 'google_scholar_author',
+              'author_id': author_id,
+              'hl': 'en',
+              'api_key': key
+          })
+
+          try:
+              with urllib.request.urlopen(
+                  'https://serpapi.com/search.json?' + params,
+                  timeout=60
+              ) as response:
+                  result = json.load(response)
+
+              metrics = {}
+
+              for row in result['cited_by']['table']:
+                  for field in ('citations', 'h_index', 'i10_index'):
+                      if field in row:
+                          value = row[field]['all']
+                          if type(value) is not int or value < 0:
+                              raise ValueError('Invalid metric')
+                          metrics[field] = value
+
+              if len(metrics) != 3:
+                  raise ValueError('Missing metrics')
+
+          except Exception:
+              raise SystemExit(
+                  'Scholar retrieval failed. Check API key and profile URL.'
+              ) from None
+
+          metrics['updated_at'] = datetime.now(timezone.utc).isoformat()
+          metrics['source'] = 'Google Scholar via SerpApi'
+
+          Path('assets/scholar-metrics.json').write_text(
+              json.dumps(metrics, indent=2) + '\n',
+              encoding='utf-8'
+          )
+          PYCODE
+
+      - name: Save metrics to repository
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/scholar-metrics.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Update Google Scholar metrics'
+          git pull --rebase origin main
+          git push origin HEAD:main

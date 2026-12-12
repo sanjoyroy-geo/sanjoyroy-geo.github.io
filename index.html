@@ -744,7 +744,7 @@ body.dark .collab-marker span{background:radial-gradient(circle at 32% 25%,#369e
 <div class="eyebrow">08 / In the field</div>
 <h2>Photo album</h2>
 </div>
-<p>Fieldwork, research presentations and academic life.</p>
+<p>A visual record of fieldwork, research presentations and academic life.</p>
 </div>
 <div class="card album" id="album" role="region" aria-roledescription="carousel" aria-label="Research photo album">
 <div class="album-stage">
@@ -780,7 +780,6 @@ body.dark .collab-marker span{background:radial-gradient(circle at 32% 25%,#369e
 <div id="album-dots" class="album-dots" aria-label="Choose photograph" hidden>
 </div>
 </div>
-<p id="gallery-note" class="note">A visual record of fieldwork, research presentations and academic life.</p>
 </section>
 </div>
 <section class="contact" id="contact">
@@ -849,7 +848,7 @@ function show(i){if(!slides.length)return;index=(i+slides.length)%slides.length;
 function move(i){show(i);schedule()}
 el('album-prev').addEventListener('click',()=>move(index-1));el('album-next').addEventListener('click',()=>move(index+1));toggle.addEventListener('click',()=>{playing=!playing;sync();schedule()});stage.addEventListener('mouseenter',()=>{hover=true;schedule()});stage.addEventListener('mouseleave',()=>{hover=false;schedule()});stage.addEventListener('focusin',()=>{focusWithin=true;schedule()});stage.addEventListener('focusout',e=>{if(!stage.contains(e.relatedTarget)){focusWithin=false;schedule()}});document.addEventListener('visibilitychange',schedule);reduced.addEventListener('change',e=>{if(e.matches)playing=false;sync();schedule()});
 function verify(photo){return new Promise(resolve=>{const probe=new Image();let settled=false;const finish=v=>{if(!settled){settled=true;clearTimeout(timeout);resolve(v)}};const timeout=setTimeout(()=>finish(null),8000);probe.onload=()=>finish({...photo,loadedSrc:probe.src});probe.onerror=()=>{if(photo.fallback&&probe.getAttribute('src')!==photo.fallback)probe.src=photo.fallback;else finish(null)};probe.src=photo.src})}
-const configured=(window.GALLERY||[]).filter(p=>p&&/^assets\/gallery\/[a-zA-Z0-9_.-]+$/.test(p.src||''));const initial=[{src:'assets/profile.jpg',fallback:'https://www.lsu.edu/ga/images/2025gradstudents/sr.png',title:'Academic profile',alt:'Academic profile photograph',caption:'Louisiana State University'},...configured];
+const initial = [...configured];
 Promise.all(initial.map(verify)).then(results=>{slides=results.filter(Boolean);if(!slides.length)return;controls.hidden=slides.length<2;dots.hidden=slides.length<2;progress.hidden=slides.length<2;if(slides.length>1)slides.forEach((p,i)=>{const b=document.createElement('button');b.type='button';b.className='album-dot';b.setAttribute('aria-label',`Show photograph ${i+1}: ${p.title||'Research photograph'}`);const thumb=document.createElement('img');thumb.src=p.loadedSrc;thumb.alt='';thumb.loading='lazy';b.appendChild(thumb);b.addEventListener('click',()=>move(i));dots.appendChild(b)});sync();show(0);schedule()});
 })();
 

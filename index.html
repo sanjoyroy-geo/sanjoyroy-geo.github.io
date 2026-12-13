@@ -428,6 +428,15 @@ body.dark .collab-marker span{background:radial-gradient(circle at 32% 25%,#369e
 #about .about-research-areas{display:flex;flex-direction:column;gap:12px;min-width:0}
 #about .research-disasters{margin:0}
 @media(max-width:640px){#about .about-interests{grid-template-columns:1fr;align-items:start}}
+
+/* Research hero background: decorative image, live HTML content above. */
+#home.hero{background:#10232e;isolation:isolate}
+#home.hero::after{inset:0;opacity:1;mask-image:none;-webkit-mask-image:none;background:linear-gradient(90deg,#10232e 0%,rgba(16,35,46,.98) 18%,rgba(16,35,46,.91) 38%,rgba(16,35,46,.78) 56%,rgba(16,35,46,.48) 73%,rgba(16,35,46,.12) 100%),url('assets/hero-background.jpg') right center/cover no-repeat;z-index:0}
+#home.hero .wrap{z-index:1}
+#home.hero .intro{text-shadow:0 1px 6px rgba(8,22,30,.75)}
+@media(max-width:900px){#home.hero::after{background:linear-gradient(90deg,rgba(16,35,46,.98),rgba(16,35,46,.82) 60%,rgba(16,35,46,.52)),url('assets/hero-background.jpg') right center/cover no-repeat}}
+@media(max-width:600px){#home.hero::after{background:linear-gradient(180deg,rgba(16,35,46,.90),rgba(16,35,46,.79)),url('assets/hero-background.jpg') 78% center/cover no-repeat}}
+@media print{#home.hero::after{display:none}}
 </style><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 </head>
 <body>
@@ -457,8 +466,8 @@ body.dark .collab-marker span{background:radial-gradient(circle at 32% 25%,#369e
 <div class="intro">
 <div class="eyebrow">Geography · Earth observation · GeoAI</div>
 <h1>Sanjoy Roy</h1>
-<h2>PhD Researcher · Geography &amp; Geospatial AI</h2>
-<p>PhD student in Geography at Louisiana State University and researcher in the Technology Intensive Geospatial and Remote Sensing (TIGeRS) Lab. My work combines Earth observation, spatial analysis and geospatial AI to understand environmental change and support sustainable land management.</p>
+<h2>PhD Researcher · Geography &amp; Anthropology<br>Louisiana State University</h2>
+<p>PhD student in Geography at Louisiana State University and researcher in the Technology Intensive Geospatial and Remote Sensing (TIGeRS) Lab. My work combines Earth observation, spatial analysis and machine learning to understand environmental change and support sustainable land management.</p>
 <div class="actions">
 <a class="btn primary" href="#research">Explore research</a>
 <a class="btn" href="#publications">Publications</a>
@@ -492,7 +501,7 @@ body.dark .collab-marker span{background:radial-gradient(circle at 32% 25%,#369e
 <span>Earth observation methods</span>
 </div>
 <div class="stat">
-<b>Louisiana State University</b>
+<b>LSU</b>
 <span>Doctoral research · TIGeRS Lab</span>
 </div>
 </div>

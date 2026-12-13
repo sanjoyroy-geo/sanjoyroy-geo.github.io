@@ -1,0 +1,361 @@
+{
+  "articles": [
+    {
+      "title": "Integrating machine learning and remote sensing for comprehensive drought modeling in Louisiana, USA",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=0bVToIoAAAAJ&sortby=pubdate&citation_for_view=0bVToIoAAAAJ:Ic1VZgkJnDsC",
+      "citation_id": "0bVToIoAAAAJ:Ic1VZgkJnDsC",
+      "authors": "MA Sresto, X Meng, B Awasthi, S Siddika, S Saha, S Roy, AHMM Islam, ...",
+      "publication": "Science of The Total Environment 1056 (182386), 1-18, 2026",
+      "cited_by": {
+        "value": null
+      },
+      "year": "2026"
+    },
+    {
+      "title": "Assessment of coastal vulnerability in the era of sea level rise along the coast of Bangladesh",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=0bVToIoAAAAJ&sortby=pubdate&citation_for_view=0bVToIoAAAAJ:lYAcb2jw7qUC",
+      "citation_id": "0bVToIoAAAAJ:lYAcb2jw7qUC",
+      "authors": "R Mahmood, S Roy, MB Hossain, L Zhang",
+      "publication": "Natural Hazards, 2025",
+      "cited_by": {
+        "value": 6,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7807276224482009667",
+        "serpapi_link": "https://serpapi.com/search.json?cites=7807276224482009667&engine=google_scholar&hl=en",
+        "cites_id": "7807276224482009667"
+      },
+      "year": "2025"
+    },
+    {
+      "title": "Spatiotemporal distribution of cyclone-induced casualties in coastal Bangladesh (1970–2021): a comprehensive assessment",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=0bVToIoAAAAJ&sortby=pubdate&citation_for_view=0bVToIoAAAAJ:nqdriD65xNoC",
+      "citation_id": "0bVToIoAAAAJ:nqdriD65xNoC",
+      "authors": "T Rahman, MAA Hoque, S Roy, B Pradhan",
+      "publication": "Spatial Information Research 33 (49), 1 - 16, 2025",
+      "cited_by": {
+        "value": 2,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=5443717369211534145",
+        "serpapi_link": "https://serpapi.com/search.json?cites=5443717369211534145&engine=google_scholar&hl=en",
+        "cites_id": "5443717369211534145"
+      },
+      "year": "2025"
+    },
+    {
+      "title": "Shoreline dynamics in response to sea-level changes on the eastern coast of Bangladesh",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=0bVToIoAAAAJ&sortby=pubdate&citation_for_view=0bVToIoAAAAJ:z8nqeaKD1nsC",
+      "citation_id": "0bVToIoAAAAJ:z8nqeaKD1nsC",
+      "authors": "MMH Saddam, KT Hossain, P Mollick, M Salauddin, S Roy, AU Ahmad, ...",
+      "publication": "Environmental Monitoring and Assessment 197 (942), 2-17, 2025",
+      "cited_by": {
+        "value": 19,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1169773674533615899",
+        "serpapi_link": "https://serpapi.com/search.json?cites=1169773674533615899&engine=google_scholar&hl=en",
+        "cites_id": "1169773674533615899"
+      },
+      "year": "2025"
+    },
+    {
+      "title": "Mapping tropical cyclone risks in coastal Bangladesh: An integrated geospatial approach",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=0bVToIoAAAAJ&sortby=pubdate&citation_for_view=0bVToIoAAAAJ:tuHXwOkdijsC",
+      "citation_id": "0bVToIoAAAAJ:tuHXwOkdijsC",
+      "authors": "MAA Hoque, ML Sardar, MS Sami, S Roy, SA Mukul, B Pradhan",
+      "publication": "Earth Systems and Environment 9 (2), 1353-1370, 2025",
+      "cited_by": {
+        "value": 15,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7894690815124814700",
+        "serpapi_link": "https://serpapi.com/search.json?cites=7894690815124814700&engine=google_scholar&hl=en",
+        "cites_id": "7894690815124814700"
+      },
+      "year": "2025"
+    },
+    {
+      "title": "Dhaka's deadly air: What we know and what we can do",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=0bVToIoAAAAJ&sortby=pubdate&citation_for_view=0bVToIoAAAAJ:MLfJN-KU85MC",
+      "citation_id": "0bVToIoAAAAJ:MLfJN-KU85MC",
+      "authors": "S Roy, AKMTI Khan, MM Rahman, N Sumaiya, A Razi, IJ Ria, R Haque, ...",
+      "publication": "https://www.thedailystar.net/opinion/focus/news/what-we-know-and-what-we-can …, 2025",
+      "cited_by": {
+        "value": null
+      },
+      "year": "2025"
+    },
+    {
+      "title": "More robust offshore wind energy planning through model ensembling",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=0bVToIoAAAAJ&sortby=pubdate&citation_for_view=0bVToIoAAAAJ:b1wdh0AR-JQC",
+      "citation_id": "0bVToIoAAAAJ:b1wdh0AR-JQC",
+      "authors": "D Depellegrin, M Ambrosino, S Roy, J Sanabria, CM Llambrich",
+      "publication": "npj Ocean Sustainability 3 (1), 58, 2024",
+      "cited_by": {
+        "value": 8,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7683702297522725878",
+        "serpapi_link": "https://serpapi.com/search.json?cites=7683702297522725878&engine=google_scholar&hl=en",
+        "cites_id": "7683702297522725878"
+      },
+      "year": "2024"
+    },
+    {
+      "title": "Multi-pressure based environmental vulnerability assessment in a coastal area of Bangladesh: a case study on Cox’s Bazar",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=0bVToIoAAAAJ&sortby=pubdate&citation_for_view=0bVToIoAAAAJ:kuK5TVdYjLIC",
+      "citation_id": "0bVToIoAAAAJ:kuK5TVdYjLIC",
+      "authors": "S Roy, M Saha, MM Hasan, A Razzaque, N Sumaiya, MAA Hoque, ...",
+      "publication": "Geomatica 76 (2), 1-15, 2024",
+      "cited_by": {
+        "value": 13,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3121899874524603847",
+        "serpapi_link": "https://serpapi.com/search.json?cites=3121899874524603847&engine=google_scholar&hl=en",
+        "cites_id": "3121899874524603847"
+      },
+      "year": "2024"
+    },
+    {
+      "title": "Trees are Dhaka’s saviours",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=0bVToIoAAAAJ&sortby=pubdate&citation_for_view=0bVToIoAAAAJ:vbGhcppDl1QC",
+      "citation_id": "0bVToIoAAAAJ:vbGhcppDl1QC",
+      "authors": "B Dhar, S Roy",
+      "publication": "https://www.thedailystar.net/opinion/views/news/trees-are-dhakas-saviours …, 2024",
+      "cited_by": {
+        "value": null
+      },
+      "year": "2024"
+    },
+    {
+      "title": "Risk-based analysis of recreational ecosystem services supply and demand in beach areas of the Adriatic Sea",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=0bVToIoAAAAJ&sortby=pubdate&citation_for_view=0bVToIoAAAAJ:p__nRnzSRKYC",
+      "citation_id": "0bVToIoAAAAJ:p__nRnzSRKYC",
+      "authors": "D Depellegrin, CM Llambrich, S Roy, J Anbleyth-Evans, L Bongiorni, ...",
+      "publication": "Ocean & Coastal Management 243 (106725), 1-13, 2023",
+      "cited_by": {
+        "value": 15,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4873380445243825551",
+        "serpapi_link": "https://serpapi.com/search.json?cites=4873380445243825551&engine=google_scholar&hl=en",
+        "cites_id": "4873380445243825551"
+      },
+      "year": "2023"
+    },
+    {
+      "title": "Mangrove forests: Nature's frontier between life and loss",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=0bVToIoAAAAJ&sortby=pubdate&citation_for_view=0bVToIoAAAAJ:BwyfMAYsbu0C",
+      "citation_id": "0bVToIoAAAAJ:BwyfMAYsbu0C",
+      "authors": "S Roy, S Nahar",
+      "publication": "https://www.thedailystar.net/opinion/views/news/mangrove-forests-natures …, 2022",
+      "cited_by": {
+        "value": null
+      },
+      "year": "2022"
+    },
+    {
+      "title": "Favourable climatic niche in low elevations outside the flood zone characterises the distribution pattern of venomous snakes in Bangladesh",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=0bVToIoAAAAJ&sortby=pubdate&citation_for_view=0bVToIoAAAAJ:ML0RJ9NH7IQC",
+      "citation_id": "0bVToIoAAAAJ:ML0RJ9NH7IQC",
+      "authors": "MAW Chowdhury, S Varela, S Roy, MM Rahman, M Noman, IKA Haidar, ...",
+      "publication": "Journal of Tropical Ecology, 1-14, 2022",
+      "cited_by": {
+        "value": 16,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15946350044779012695",
+        "serpapi_link": "https://serpapi.com/search.json?cites=15946350044779012695&engine=google_scholar&hl=en",
+        "cites_id": "15946350044779012695"
+      },
+      "year": "2022"
+    },
+    {
+      "title": "Exposure of Coastal Ecosystem Services to Natural Hazards in the Bangladesh Coast",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=0bVToIoAAAAJ&sortby=pubdate&citation_for_view=0bVToIoAAAAJ:Z5m8FVwuT1cC",
+      "citation_id": "0bVToIoAAAAJ:Z5m8FVwuT1cC",
+      "authors": "S Roy, D Depellegrin",
+      "publication": "Human-Nature Interactions: Exploring Nature’s Values Across Landscapes, 375-387, 2022",
+      "cited_by": {
+        "value": 7,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2223809608049946768",
+        "serpapi_link": "https://serpapi.com/search.json?cites=2223809608049946768&engine=google_scholar&hl=en",
+        "cites_id": "2223809608049946768"
+      },
+      "year": "2022"
+    },
+    {
+      "title": "Development and analysis of a geospatial database for maritime spatial planning in Bangladesh",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=0bVToIoAAAAJ&sortby=pubdate&citation_for_view=0bVToIoAAAAJ:BUYA1_V_uYcC",
+      "citation_id": "0bVToIoAAAAJ:BUYA1_V_uYcC",
+      "authors": "S Roy, MS Hossain, MK Badhon, SU Chowdhury, N Sumaiya, ...",
+      "publication": "Journal of Environmental Management 317, 115495, 2022",
+      "cited_by": {
+        "value": 19,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16673816108404480896",
+        "serpapi_link": "https://serpapi.com/search.json?cites=16673816108404480896&engine=google_scholar&hl=en",
+        "cites_id": "16673816108404480896"
+      },
+      "year": "2022"
+    },
+    {
+      "title": "Coastal erosion risk assessment in the dynamic estuary: The Meghna estuary case of Bangladesh coast",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=0bVToIoAAAAJ&sortby=pubdate&citation_for_view=0bVToIoAAAAJ:vDijr-p_gm4C",
+      "citation_id": "0bVToIoAAAAJ:vDijr-p_gm4C",
+      "authors": "S Roy, S Pandit, M Papia, MM Rahman, JCOR Ocampo, MA Razi, ...",
+      "publication": "International Journal of Disaster Risk Reduction 61, 102364, 2021",
+      "cited_by": {
+        "value": 46,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6259408985383827111",
+        "serpapi_link": "https://serpapi.com/search.json?cites=6259408985383827111&engine=google_scholar&hl=en",
+        "cites_id": "6259408985383827111"
+      },
+      "year": "2021"
+    },
+    {
+      "title": "Lessons learnt and best practices of managing coastal risk from local communities’ perspectives: technical report",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=0bVToIoAAAAJ&sortby=pubdate&citation_for_view=0bVToIoAAAAJ:4MWp96NkSFoC",
+      "citation_id": "0bVToIoAAAAJ:4MWp96NkSFoC",
+      "authors": "S Roy, N Solís-Miranda, BK Mabert, KO Hwedie, V Noon, N Gueye, ...",
+      "publication": "UNESCO/IOC, 2021",
+      "cited_by": {
+        "value": 3,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=3745697829583970428",
+        "serpapi_link": "https://serpapi.com/search.json?cites=3745697829583970428&engine=google_scholar&hl=en",
+        "cites_id": "3745697829583970428"
+      },
+      "year": "2021"
+    },
+    {
+      "title": "Geospatial analysis of COVID-19 lockdown effects on air quality in the south and southeast Asian region",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=0bVToIoAAAAJ&sortby=pubdate&citation_for_view=0bVToIoAAAAJ:EkHepimYqZsC",
+      "citation_id": "0bVToIoAAAAJ:EkHepimYqZsC",
+      "authors": "S Roy, M Saha, B Dhar, S Pandit, R Nasrin",
+      "publication": "Science of The Total Environment 756, 144009, 2020",
+      "cited_by": {
+        "value": 68,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12781100101447754129",
+        "serpapi_link": "https://serpapi.com/search.json?cites=12781100101447754129&engine=google_scholar&hl=en",
+        "cites_id": "12781100101447754129"
+      },
+      "year": "2020"
+    },
+    {
+      "title": "Tackling the pandemic by geospatial mapping",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=0bVToIoAAAAJ&sortby=pubdate&citation_for_view=0bVToIoAAAAJ:ipzZ9siozwsC",
+      "citation_id": "0bVToIoAAAAJ:ipzZ9siozwsC",
+      "authors": "MA Razi, S Roy",
+      "publication": "https://www.thedailystar.net/opinion/news/tackling-the-pandemic-geospatial …, 2020",
+      "cited_by": {
+        "value": null
+      },
+      "year": "2020"
+    },
+    {
+      "title": "Examining the nexus between land surface temperature and urban growth in Chattogram Metropolitan Area of Bangladesh using long term Landsat series data",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=0bVToIoAAAAJ&sortby=pubdate&citation_for_view=0bVToIoAAAAJ:uc_IGeMz5qoC",
+      "citation_id": "0bVToIoAAAAJ:uc_IGeMz5qoC",
+      "authors": "S Roy, S Pandit, EA Eva, MSH Bagmar, M Papia, L Banik, T Dube, ...",
+      "publication": "Urban Climate 32, 1-22, 2020",
+      "cited_by": {
+        "value": 203,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17893491193311737151",
+        "serpapi_link": "https://serpapi.com/search.json?cites=17893491193311737151&engine=google_scholar&hl=en",
+        "cites_id": "17893491193311737151"
+      },
+      "year": "2020"
+    },
+    {
+      "title": "Assessing marine ecosystem services richness and exposure to anthropogenic threats in small sea areas: A case study for the Lithuanian sea space",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=0bVToIoAAAAJ&sortby=pubdate&citation_for_view=0bVToIoAAAAJ:9Nmd_mFXekcC",
+      "citation_id": "0bVToIoAAAAJ:9Nmd_mFXekcC",
+      "authors": "D Depellegrin, S Menegon, L Gusatu, S Roy, I Misiunė",
+      "publication": "Ecological Indicators 108, 105730, 2020",
+      "cited_by": {
+        "value": 51,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4324236759097290378",
+        "serpapi_link": "https://serpapi.com/search.json?cites=4324236759097290378&engine=google_scholar&hl=en",
+        "cites_id": "4324236759097290378"
+      },
+      "year": "2020"
+    },
+    {
+      "title": "Assessment of coastal vulnerability to multi-hazardous events using geospatial techniques along the eastern coast of Bangladesh",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=0bVToIoAAAAJ&cstart=20&sortby=pubdate&citation_for_view=0bVToIoAAAAJ:XD-gHx7UXLsC",
+      "citation_id": "0bVToIoAAAAJ:XD-gHx7UXLsC",
+      "authors": "MAA Hoque, N Ahmed, B Pradhan, S Roy",
+      "publication": "Ocean & Coastal Management 181, 1-17, 2019",
+      "cited_by": {
+        "value": 155,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=1771884173636906962",
+        "serpapi_link": "https://serpapi.com/search.json?cites=1771884173636906962&engine=google_scholar&hl=en",
+        "cites_id": "1771884173636906962"
+      },
+      "year": "2019"
+    },
+    {
+      "title": "Tropical cyclone risk assessment using geospatial techniques for the eastern coastal region of Bangladesh",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=0bVToIoAAAAJ&cstart=20&sortby=pubdate&citation_for_view=0bVToIoAAAAJ:t7zJ5fGR-2UC",
+      "citation_id": "0bVToIoAAAAJ:t7zJ5fGR-2UC",
+      "authors": "MAA Hoque, B Pradhan, N Ahmed, S Roy",
+      "publication": "Science of The Total Environment 692, 10-22, 2019",
+      "cited_by": {
+        "value": 167,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9500317096624535644",
+        "serpapi_link": "https://serpapi.com/search.json?cites=9500317096624535644&engine=google_scholar&hl=en",
+        "cites_id": "9500317096624535644"
+      },
+      "year": "2019"
+    },
+    {
+      "title": "Assessing topographic controls on vegetation characteristics in Chittagong Hill Tracts (CHT) from remotely sensed data",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=0bVToIoAAAAJ&cstart=20&sortby=pubdate&citation_for_view=0bVToIoAAAAJ:uJ-U7cs_P_0C",
+      "citation_id": "0bVToIoAAAAJ:uJ-U7cs_P_0C",
+      "authors": "A Emran, S Roy, MSH Bagmar, C Mitra",
+      "publication": "Remote Sensing Applications: Society and Environment 11, 198-208, 2018",
+      "cited_by": {
+        "value": 51,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15355708868035820597",
+        "serpapi_link": "https://serpapi.com/search.json?cites=15355708868035820597&engine=google_scholar&hl=en",
+        "cites_id": "15355708868035820597"
+      },
+      "year": "2018"
+    },
+    {
+      "title": "Monitoring shoreline dynamics using landsat and hydrological data: A case study of Sandwip Island of Bangladesh",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=0bVToIoAAAAJ&cstart=20&sortby=pubdate&citation_for_view=0bVToIoAAAAJ:z_wVstp3MssC",
+      "citation_id": "0bVToIoAAAAJ:z_wVstp3MssC",
+      "authors": "S Roy, R Mahmood",
+      "publication": "The Pennsylvania Geographer 54 (2), 20-41, 2016",
+      "cited_by": {
+        "value": 41,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=4749839519538282144",
+        "serpapi_link": "https://serpapi.com/search.json?cites=4749839519538282144&engine=google_scholar&hl=en",
+        "cites_id": "4749839519538282144"
+      },
+      "year": "2016"
+    },
+    {
+      "title": "Suspended Sediment Estimation and Siltation in the Bay of Bengal Using Geo-spatial Techniques",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=0bVToIoAAAAJ&cstart=20&sortby=pubdate&citation_for_view=0bVToIoAAAAJ:VLnqNzywnoUC",
+      "citation_id": "0bVToIoAAAAJ:VLnqNzywnoUC",
+      "authors": "S Roy, MS Islam",
+      "publication": "Coastal and Marine Environment of Bangladesh, 312-327, 2016",
+      "cited_by": {
+        "value": null
+      },
+      "year": "2016"
+    },
+    {
+      "title": "Monitoring and prediction of land use/land cover change using the integration of Markov chain model and cellular automation in the Southeastern Tertiary Hilly Area of Bangladesh",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=0bVToIoAAAAJ&cstart=20&sortby=pubdate&citation_for_view=0bVToIoAAAAJ:d1gkVwhDpl0C",
+      "citation_id": "0bVToIoAAAAJ:d1gkVwhDpl0C",
+      "authors": "S Roy, K Farzana, M Papia, M Hasan",
+      "publication": "Int. J. Sci. Basic Appl. Res 24 (4), 125-148, 2015",
+      "cited_by": {
+        "value": 83,
+        "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=2873704179534652751",
+        "serpapi_link": "https://serpapi.com/search.json?cites=2873704179534652751&engine=google_scholar&hl=en",
+        "cites_id": "2873704179534652751"
+      },
+      "year": "2015"
+    },
+    {
+      "title": "Thesis Title Supporting Multiscale Maritime Governance through Maritime Spatial Planning Relevant Data and Assessment Techniques in the Adriatic-Ionian Macro-Region",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=0bVToIoAAAAJ&cstart=20&sortby=pubdate&citation_for_view=0bVToIoAAAAJ:ILKRHgRFtOwC",
+      "citation_id": "0bVToIoAAAAJ:ILKRHgRFtOwC",
+      "authors": "S Roy",
+      "cited_by": {
+        "value": null
+      },
+      "year": ""
+    }
+  ],
+  "updated_at": "2026-12-13T04:05:48.464743+00:00"
+}

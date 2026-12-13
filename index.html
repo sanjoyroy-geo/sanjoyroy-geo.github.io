@@ -422,6 +422,12 @@ body.dark .collab-marker span{background:radial-gradient(circle at 32% 25%,#369e
 #cv .cv-employment .timeline .meta{display:block;margin-bottom:3px}
 @media(max-width:840px){#cv .cv-balanced{grid-template-columns:1fr;gap:16px}#cv .cv-employment .timeline{align-content:start}}
 @media print{#cv .cv-balanced{grid-template-columns:1fr}#cv .cv-employment .timeline{align-content:start}}
+
+/* Research areas relocated from CV to About. */
+#about .about-interests{grid-template-columns:minmax(0,2.6fr) minmax(0,1fr);align-items:center}
+#about .about-research-areas{display:flex;flex-direction:column;gap:12px;min-width:0}
+#about .research-disasters{margin:0}
+@media(max-width:640px){#about .about-interests{grid-template-columns:1fr;align-items:start}}
 </style><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 </head>
 <body>
@@ -513,20 +519,19 @@ body.dark .collab-marker span{background:radial-gradient(circle at 32% 25%,#369e
 </figure>
 </div>
 <aside class="card about-interests">
-<div class="eyebrow">Research interests</div>
+<div class="about-research-areas">
+<div class="eyebrow">Research Areas</div>
 <div class="chips">
-<span class="chip">Remote sensing</span>
-<span class="chip">GeoAI</span>
-<span class="chip">Precision agriculture</span>
-<span class="chip">GIS</span>
-<span class="chip">Biomass modeling</span>
-<span class="chip">Coastal vulnerability</span>
-<span class="chip">Spatial planning</span>
-<span class="chip">Environmental hazards</span>
+<span class="chip">Precision Agriculture</span>
+<span class="chip">Natural Disasters</span>
+<span class="chip">Urban Climate</span>
+<span class="chip">Land Use Change</span>
+<span class="chip">Marine Spatial Planning</span>
+<span class="chip">Ecosystem-based Management</span>
+<span class="chip">Ecosystem Service Assessment</span>
 </div>
-<p>
-<strong>Doctoral advisor</strong>
-<br>Professor Xuelian (Shelley) Meng</p>
+<p class="research-disasters"><strong>Natural Disasters:</strong> Cyclone, Flood, Coastal Land Loss, Riverbank Erosion and Drought.</p>
+</div>
 <p>
 <strong>Department</strong>
 <br>Geography &amp; Anthropology, LSU</p>
@@ -688,17 +693,6 @@ body.dark .collab-marker span{background:radial-gradient(circle at 32% 25%,#369e
 <p>University of Dhaka</p>
 </div>
 </div>
-<h3 style="margin-top:24px">Research Areas</h3>
-<div class="chips">
-<span class="chip">Precision Agriculture</span>
-<span class="chip">Natural Disasters</span>
-<span class="chip">Urban Climate</span>
-<span class="chip">Land Use Change</span>
-<span class="chip">Marine Spatial Planning</span>
-<span class="chip">Ecosystem-based Management</span>
-<span class="chip">Ecosystem Service Assessment</span>
-</div>
-<p style="margin-top:12px"><strong>Natural Disasters:</strong> Cyclone, Flood, Coastal Land Loss, Riverbank Erosion and Drought.</p>
 <h3 style="margin-top:24px">Research recognition</h3>
 <p>Erasmus Mundus scholarship.</p>
 <h3>Publications</h3>

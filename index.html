@@ -411,6 +411,17 @@ body.dark .collab-marker span{background:radial-gradient(circle at 32% 25%,#369e
 @media(max-width:600px){#gallery .album-stage{aspect-ratio:4/3;min-height:0}#gallery .album-footer{align-items:flex-start;padding:16px;gap:12px}#gallery .album-dots{padding:0 16px 16px}#gallery .album-dot{flex-basis:65px;width:65px;height:46px}#gallery .album-tag{top:10px;left:10px;font-size:9px}}
 @media(prefers-reduced-motion:reduce){#gallery .album-progress.running span{animation:none}#gallery .album-dot{transition:none}}
 
+
+/* Balanced CV layout: scoped to the CV section only. */
+#cv .cv-balanced{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:28px}
+#cv .cv-balanced>.card{display:flex;flex-direction:column;min-width:0}
+#cv .cv-balanced .timeline{gap:14px}
+#cv .cv-academic .chips{margin:4px 0 8px}
+#cv .cv-academic>h3{margin-bottom:9px}
+#cv .cv-employment .timeline{flex:1;grid-template-rows:repeat(5,auto);align-content:space-between}
+#cv .cv-employment .timeline .meta{display:block;margin-bottom:3px}
+@media(max-width:840px){#cv .cv-balanced{grid-template-columns:1fr;gap:16px}#cv .cv-employment .timeline{align-content:start}}
+@media print{#cv .cv-balanced{grid-template-columns:1fr}#cv .cv-employment .timeline{align-content:start}}
 </style><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 </head>
 <body>
@@ -656,8 +667,8 @@ body.dark .collab-marker span{background:radial-gradient(circle at 32% 25%,#369e
 <div><div class="eyebrow">06 / Academic background</div><h2>Curriculum vitae</h2></div>
 <a id="cv-download" class="btn no-print" href="assets/cv.pdf" download="Sanjoy_Roy_CV.pdf">Download CV (PDF)</a>
 </div>
-<div class="two">
-<div class="card">
+<div class="two cv-balanced">
+<div class="card cv-academic">
 <h3>Sanjoy Roy</h3>
 <p>PhD student · Geography · Louisiana State University</p>
 <h3>Education</h3>
@@ -690,8 +701,12 @@ body.dark .collab-marker span{background:radial-gradient(circle at 32% 25%,#369e
 <span class="chip">Ecosystem Service Assessment</span>
 </div>
 <p style="margin-top:12px"><strong>Natural Disasters:</strong> Cyclone, Flood, Coastal Land Loss, Riverbank Erosion and Drought.</p>
+<h3 style="margin-top:24px">Research recognition</h3>
+<p>Erasmus Mundus scholarship.</p>
+<h3>Publications</h3>
+<p>See the <a href="#publications">selected publications</a> section for bibliographic records.</p>
 </div>
-<div class="card">
+<div class="card cv-employment">
 <h3>Employment record</h3>
 <div class="timeline">
 <div>
@@ -720,10 +735,7 @@ body.dark .collab-marker span{background:radial-gradient(circle at 32% 25%,#369e
 <p>International Union for Conservation of Nature (IUCN), Dhaka, Bangladesh</p>
 </div>
 </div>
-<h3 style="margin-top:24px">Research recognition</h3>
-<p>Erasmus Mundus scholarship.</p>
-<h3>Publications</h3>
-<p>See the <a href="#publications">selected publications</a> section for bibliographic records.</p>
+
 </div>
 </div>
 </section>

@@ -632,6 +632,7 @@ body.dark .collab-marker span{background:radial-gradient(circle at 32% 25%,#369e
 <div class="eyebrow">05 / Instruments &amp; methods</div>
 <h2>Research tools &amp; equipment</h2>
 </div>
+<p>Platforms, sensors and field instruments for collecting high-resolution geospatial and environmental data.</p>
 </div>
 <div class="equipment-grid" id="equipment-grid">
 </div>
@@ -652,20 +653,13 @@ body.dark .collab-marker span{background:radial-gradient(circle at 32% 25%,#369e
 </section>
 <section id="cv">
 <div class="section-head">
-<div>
-<div class="eyebrow">06 / Academic background</div>
-<h2>Curriculum vitae</h2>
-</div>
-<a class="btn no-print"
-   href="assets/cv.pdf"
-   download="Sanjoy_Roy_CV.pdf">
-   Download CV (PDF)
-</a>
+<div><div class="eyebrow">06 / Academic background</div><h2>Curriculum vitae</h2></div>
+<a id="cv-download" class="btn no-print" href="assets/cv.pdf" download="Sanjoy_Roy_CV.pdf">Download CV (PDF)</a>
 </div>
 <div class="two">
 <div class="card">
 <h3>Sanjoy Roy</h3>
-<p>PhD student · Geography · Louisiana State University<br>sroy.du@gmail.com · ORCID 0000-0002-5699-0758</p>
+<p>PhD student · Geography · Louisiana State University</p>
 <h3>Education</h3>
 <div class="timeline">
 <div>
@@ -685,26 +679,51 @@ body.dark .collab-marker span{background:radial-gradient(circle at 32% 25%,#369e
 <p>University of Dhaka</p>
 </div>
 </div>
-<h3>Research experience</h3>
-<p>TIGeRS Lab, Louisiana State University. Previous research and professional contributions include geographic research, coastal and marine planning, and environmental analysis.</p>
+<h3 style="margin-top:24px">Research Areas</h3>
+<div class="chips">
+<span class="chip">Precision Agriculture</span>
+<span class="chip">Natural Disasters</span>
+<span class="chip">Urban Climate</span>
+<span class="chip">Land Use Change</span>
+<span class="chip">Marine Spatial Planning</span>
+<span class="chip">Ecosystem-based Management</span>
+<span class="chip">Ecosystem Service Assessment</span>
+</div>
+<p style="margin-top:12px"><strong>Natural Disasters:</strong> Cyclone, Flood, Coastal Land Loss, Riverbank Erosion and Drought.</p>
 </div>
 <div class="card">
-<h3>Methods and technical expertise</h3>
-<div class="chips">
-<span class="chip">R</span>
-<span class="chip">Python</span>
-<span class="chip">GIS</span>
-<span class="chip">Remote sensing</span>
-<span class="chip">Google Earth Engine</span>
-<span class="chip">Machine learning</span>
-<span class="chip">Spatial analysis</span>
+<h3>Employment record</h3>
+<div class="timeline">
+<div>
+<span class="meta" style="color:var(--accent)">2025 – Present</span>
+<h3>Graduate Research Assistant</h3>
+<p>Department of Geography and Anthropology, Louisiana State University, Baton Rouge, USA</p>
 </div>
-<h3>Research recognition</h3>
+<div>
+<span class="meta" style="color:var(--accent)">2017 – 2025</span>
+<h3>Senior Researcher and Coordinator</h3>
+<p>Geographic Research Unit, Bengal Institute, Dhaka, Bangladesh</p>
+</div>
+<div>
+<span class="meta" style="color:var(--accent)">2020</span>
+<h3>National Consultant (Bangladesh)</h3>
+<p>Intergovernmental Oceanographic Commission (IOC), UNESCO</p>
+</div>
+<div>
+<span class="meta" style="color:var(--accent)">2019</span>
+<h3>Research Intern</h3>
+<p>National Research Council – Institute of Marine Sciences (CNR-ISMAR), Venice, Italy</p>
+</div>
+<div>
+<span class="meta" style="color:var(--accent)">2014 – 2016</span>
+<h3>Project Assistant (GIS and Remote Sensing)</h3>
+<p>International Union for Conservation of Nature (IUCN), Dhaka, Bangladesh</p>
+</div>
+</div>
+<h3 style="margin-top:24px">Research recognition</h3>
 <p>Erasmus Mundus scholarship.</p>
 <h3>Publications</h3>
-<p>See the selected publications section and ORCID for bibliographic records.</p>
-<p class="note">This is a concise online CV, not a replacement for the full approved CV.</p>
-<a id="cv-download" class="btn no-print" hidden href="assets/cv.pdf" download>Download full CV (PDF)</a>
+<p>See the <a href="#publications">selected publications</a> section for bibliographic records.</p>
 </div>
 </div>
 </section>
@@ -714,6 +733,7 @@ body.dark .collab-marker span{background:radial-gradient(circle at 32% 25%,#369e
 <div class="eyebrow">07 / Research notes</div>
 <h2>2 Minutes Blog</h2>
 </div>
+<p>Draft research notes prepared for author review before publication.</p>
 </div>
 <div class="grid blog">
 <article class="card">
@@ -751,6 +771,7 @@ body.dark .collab-marker span{background:radial-gradient(circle at 32% 25%,#369e
 <div class="eyebrow">08 / In the field</div>
 <h2>Photo album</h2>
 </div>
+<p>Fieldwork, research presentations and academic life.</p>
 </div>
 <div class="card album" id="album" role="region" aria-roledescription="carousel" aria-label="Research photo album">
 <div class="album-stage">
@@ -786,6 +807,7 @@ body.dark .collab-marker span{background:radial-gradient(circle at 32% 25%,#369e
 <div id="album-dots" class="album-dots" aria-label="Choose photograph" hidden>
 </div>
 </div>
+<p id="gallery-note" class="note">A visual record of fieldwork, research presentations and academic life.</p>
 </section>
 </div>
 <section class="contact" id="contact">
@@ -999,8 +1021,7 @@ if(cfg.autoCitations!==false)refreshCounts();
       popup.append(list);marker.bindPopup(popup,{maxWidth:300});shown++;
     }
     const date=new Date(data.updated_at);
-    note.hidden = true;
-    note.style.display = 'none';
+    if(shown){note.hidden=true;note.style.display='none';}else{note.textContent='No mapped affiliation countries';}
     if(window.ResizeObserver){let width=target.clientWidth,height=target.clientHeight;new ResizeObserver(()=>{if(target.clientWidth!==width||target.clientHeight!==height){width=target.clientWidth;height=target.clientHeight;fitWorld();}}).observe(target);}
   } catch(error) { note.textContent='Collaboration map unavailable. Please try again later.'; console.warn('Collaboration map:',error.message); }
 })();

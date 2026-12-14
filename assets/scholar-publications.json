@@ -18,7 +18,7 @@
       "authors": "R Mahmood, S Roy, MB Hossain, L Zhang",
       "publication": "Natural Hazards, 2025",
       "cited_by": {
-        "value": 6,
+        "value": 7,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7807276224482009667",
         "serpapi_link": "https://serpapi.com/search.json?cites=7807276224482009667&engine=google_scholar&hl=en",
         "cites_id": "7807276224482009667"
@@ -149,7 +149,7 @@
       "authors": "MAW Chowdhury, S Varela, S Roy, MM Rahman, M Noman, IKA Haidar, ...",
       "publication": "Journal of Tropical Ecology, 1-14, 2022",
       "cited_by": {
-        "value": 16,
+        "value": 17,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15946350044779012695",
         "serpapi_link": "https://serpapi.com/search.json?cites=15946350044779012695&engine=google_scholar&hl=en",
         "cites_id": "15946350044779012695"
@@ -286,7 +286,7 @@
       "authors": "MAA Hoque, B Pradhan, N Ahmed, S Roy",
       "publication": "Science of The Total Environment 692, 10-22, 2019",
       "cited_by": {
-        "value": 167,
+        "value": 166,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9500317096624535644",
         "serpapi_link": "https://serpapi.com/search.json?cites=9500317096624535644&engine=google_scholar&hl=en",
         "cites_id": "9500317096624535644"
@@ -357,5 +357,5 @@
       "year": ""
     }
   ],
-  "updated_at": "2026-12-13T04:43:46.305943+00:00"
+  "updated_at": "2026-12-14T03:53:31.445119+00:00"
 }

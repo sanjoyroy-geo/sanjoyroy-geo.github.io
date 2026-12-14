@@ -1011,7 +1011,20 @@ if(cfg.autoCitations!==false)refreshCounts();
     const papers = new Map((data.publications || []).map(p=>[p.openalex_id,p.title]));
     const make = (tag, value) => { const el=document.createElement(tag); el.textContent=value; return el; };
     let shown=0; const missing=[];
-    for (const group of [...data.countries].sort((a,b)=>b.count-a.count)) {
+    // Display-only affiliation filter; keep the original synchronized data intact.
+    const excludedCountries = new Set(['CN']);
+    const excludedAuthors = new Set(data.countries
+      .filter(group => excludedCountries.has(group.country_code))
+      .flatMap(group => (group.collaborators || []).map(person => person.author_id))
+      .filter(Boolean));
+    const visibleCountries = data.countries
+      .filter(group => !excludedCountries.has(group.country_code))
+      .map(group => {
+        const collaborators = (group.collaborators || [])
+          .filter(person => !excludedAuthors.has(person.author_id));
+        return {...group, collaborators, count: collaborators.length};
+      });
+    for (const group of visibleCountries.sort((a,b)=>b.count-a.count)) {
       const code=group.country_code;
       const count=group.count;
       if (!Number.isInteger(count) || count<1) continue;

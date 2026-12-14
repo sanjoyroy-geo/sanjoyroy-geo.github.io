@@ -1,10 +1,10 @@
 // Add your approved photos to assets/equipment/ using the filenames below.
 window.EQUIPMENT = [
- {category:'Multispectral UAV imaging',title:'DJI Matrice 600 Pro',description:'Aerial platform for high-resolution multispectral image acquisition and field-scale mapping.',icon:'drone',src:'assets/equipment/dji-m600-pro.jpg'},
- {category:'Multispectral sensor',title:'MicaSense RedEdge-MX Dual',description:'Ten-band multispectral imaging for reflectance, vegetation indices and biomass modeling.',icon:'camera',src:'assets/equipment/micasense-rededge-mx.jpg'},
- {category:'RGB UAV imaging',title:'DJI Phantom 4',description:'Fine-resolution true-color imagery for visual interpretation and vegetation structure.',icon:'camera',src:'assets/equipment/dji-phantom.jpg'},
- {category:'3D LiDAR imaging',title:'Terrestrial Laser Scanner',description:'Generates high-precision 3D maps of forest structure, enabling accurate measurement of tree canopy density and trunk width.',icon:'field',src:'assets/equipment/terrestrial-lidar.jpg'},
- {category:'Survey & positioning',title:'RTK / GNSS instruments',description:'Precision positioning and field survey equipment.',icon:'rtk',src:'assets/equipment/rtk-gnss.jpg'},
+ {category:'Multispectral UAV imaging',title:'UAV Platform',description:'Aerial platform for high-resolution multispectral image acquisition and field-scale mapping.',icon:'drone',src:'assets/equipment/dji-m600-pro.jpg'},
+ {category:'Multispectral sensor',title:'Sensor',description:'Ten-band multispectral imaging for reflectance, vegetation indices and biomass modeling.',icon:'camera',src:'assets/equipment/micasense-rededge-mx.jpg'},
+ {category:'RGB UAV imaging',title:'UAV Platform',description:'Fine-resolution true-color imagery for visual interpretation and vegetation structure.',icon:'camera',src:'assets/equipment/dji-phantom.jpg'},
+ {category:'3D LiDAR imaging',title:'Laser Scanner',description:'Generates high-precision 3D maps of forest structure, enabling accurate measurement of tree canopy density and trunk width.',icon:'field',src:'assets/equipment/terrestrial-lidar.jpg'},
+ {category:'Survey & positioning',title:'Positioning instruments',description:'Precision positioning and field survey equipment.',icon:'rtk',src:'assets/equipment/rtk-gnss.jpg'},
  {category:'Georeferencing',title:'Ground control targets',description:'Ground reference targets for image alignment and spatial accuracy assessment.',icon:'target',src:'assets/equipment/ground-control.jpg'}
  
 ];

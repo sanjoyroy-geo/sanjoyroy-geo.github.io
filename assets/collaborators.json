@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T18:11:32.369451+00:00",
+  "updated_at": "2026-12-15T11:00:12.392024+00:00",
   "source": "Google Scholar via SerpApi; OpenAlex publication authorships",
   "scholar_publications": 27,
   "matched_publications": 19,
@@ -363,8 +363,7 @@
           "name": "Nasrin Rubaiya",
           "country_code": "BD",
           "institutions": [
-            "Bangladesh University of Engineering and Technology",
-            "Dhaka University of Engineering & Technology"
+            "Bangladesh University of Engineering and Technology"
           ],
           "papers": [
             "https://openalex.org/W3106655698"
@@ -1017,16 +1016,16 @@
       "openalex_id": "https://openalex.org/W3106655698"
     },
     {
-      "title": "Assessing marine ecosystem services richness and exposure to anthropogenic threats in small sea areas: A case study for the Lithuanian sea space",
-      "year": "2020",
-      "doi": "https://doi.org/10.1016/j.ecolind.2019.105730",
-      "openalex_id": "https://openalex.org/W2974338229"
-    },
-    {
       "title": "Assessing topographic controls on vegetation characteristics in Chittagong Hill Tracts (CHT) from remotely sensed data",
       "year": "2018",
       "doi": "https://doi.org/10.1016/j.rsase.2018.07.005",
       "openalex_id": "https://openalex.org/W2883925956"
+    },
+    {
+      "title": "Assessing marine ecosystem services richness and exposure to anthropogenic threats in small sea areas: A case study for the Lithuanian sea space",
+      "year": "2020",
+      "doi": "https://doi.org/10.1016/j.ecolind.2019.105730",
+      "openalex_id": "https://openalex.org/W2974338229"
     },
     {
       "title": "Coastal erosion risk assessment in the dynamic estuary: The Meghna estuary case of Bangladesh coast",

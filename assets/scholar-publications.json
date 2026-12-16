@@ -18,7 +18,7 @@
       "authors": "R Mahmood, S Roy, MB Hossain, L Zhang",
       "publication": "Natural Hazards, 2025",
       "cited_by": {
-        "value": 7,
+        "value": 6,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=7807276224482009667",
         "serpapi_link": "https://serpapi.com/search.json?cites=7807276224482009667&engine=google_scholar&hl=en",
         "cites_id": "7807276224482009667"
@@ -244,7 +244,7 @@
       "authors": "S Roy, S Pandit, EA Eva, MSH Bagmar, M Papia, L Banik, T Dube, ...",
       "publication": "Urban Climate 32, 1-22, 2020",
       "cited_by": {
-        "value": 203,
+        "value": 204,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=17893491193311737151",
         "serpapi_link": "https://serpapi.com/search.json?cites=17893491193311737151&engine=google_scholar&hl=en",
         "cites_id": "17893491193311737151"
@@ -300,7 +300,7 @@
       "authors": "A Emran, S Roy, MSH Bagmar, C Mitra",
       "publication": "Remote Sensing Applications: Society and Environment 11, 198-208, 2018",
       "cited_by": {
-        "value": 51,
+        "value": 52,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15355708868035820597",
         "serpapi_link": "https://serpapi.com/search.json?cites=15355708868035820597&engine=google_scholar&hl=en",
         "cites_id": "15355708868035820597"
@@ -357,5 +357,5 @@
       "year": ""
     }
   ],
-  "updated_at": "2026-12-15T10:11:23.653130+00:00"
+  "updated_at": "2026-12-16T06:01:29.147295+00:00"
 }

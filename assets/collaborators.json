@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T11:00:12.392024+00:00",
+  "updated_at": "2026-12-21T21:52:06.642801+00:00",
   "source": "Google Scholar via SerpApi; OpenAlex publication authorships",
   "scholar_publications": 27,
   "matched_publications": 19,
@@ -50,7 +50,7 @@
         },
         {
           "author_id": "https://openalex.org/A5015140216",
-          "name": "Sharif A. Mukul",
+          "name": "Sharif Ahmed Mukul",
           "country_code": "AU",
           "institutions": [
             "University of the Sunshine Coast"
@@ -403,7 +403,7 @@
         },
         {
           "author_id": "https://openalex.org/A5015140216",
-          "name": "Sharif A. Mukul",
+          "name": "Sharif Ahmed Mukul",
           "country_code": "BD",
           "institutions": [
             "United International University"
@@ -900,7 +900,7 @@
         },
         {
           "author_id": "https://openalex.org/A5015140216",
-          "name": "Sharif A. Mukul",
+          "name": "Sharif Ahmed Mukul",
           "country_code": "US",
           "institutions": [
             "Florida International University"
@@ -1034,16 +1034,16 @@
       "openalex_id": "https://openalex.org/W3168015993"
     },
     {
-      "title": "Shoreline dynamics in response to sea-level changes on the eastern coast of Bangladesh",
-      "year": "2025",
-      "doi": "https://doi.org/10.1007/s10661-025-14375-x",
-      "openalex_id": "https://openalex.org/W4412587813"
-    },
-    {
       "title": "Development and analysis of a geospatial database for maritime spatial planning in Bangladesh",
       "year": "2022",
       "doi": "https://doi.org/10.1016/j.jenvman.2022.115495",
       "openalex_id": "https://openalex.org/W4282842533"
+    },
+    {
+      "title": "Shoreline dynamics in response to sea-level changes on the eastern coast of Bangladesh",
+      "year": "2025",
+      "doi": "https://doi.org/10.1007/s10661-025-14375-x",
+      "openalex_id": "https://openalex.org/W4412587813"
     },
     {
       "title": "Favourable climatic niche in low elevations outside the flood zone characterises the distribution pattern of venomous snakes in Bangladesh",

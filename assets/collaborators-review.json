@@ -80,8 +80,8 @@
         "title": "'The Apple Must Fall Far From the Tree'. A Case Study of an Educational School Intervention in Lyari: An Urban Slum in Pakistan."
       },
       {
-        "id": "https://openalex.org/W4390557996",
-        "title": "Mohammad A. Quayum and Md. Mahmudul Hasan, Bangladeshi Literature in English: A Critical Anthology"
+        "id": "https://openalex.org/W3033383079",
+        "title": "When the disaster strikes: Gendered (im)mobility in Bangladesh"
       }
     ]
   },
@@ -99,8 +99,8 @@
         "title": "Ecosystem services and disservices of mangrove forests and salt marshes"
       },
       {
-        "id": "https://openalex.org/W4401400984",
-        "title": "Mangrove ecology guiding the use of mangroves as nature‐based solutions"
+        "id": "https://openalex.org/W3106295708",
+        "title": "Public Perceptions of Mangrove Forests Matter for Their Conservation"
       }
     ]
   },
@@ -148,12 +148,12 @@
     "reason": "No unique high-confidence match",
     "candidates": [
       {
-        "id": "https://openalex.org/W4406347571",
-        "title": "Reply on RC2"
-      },
-      {
         "id": "https://openalex.org/W4406347493",
         "title": "Reply on RC1"
+      },
+      {
+        "id": "https://openalex.org/W4406347571",
+        "title": "Reply on RC2"
       }
     ]
   }

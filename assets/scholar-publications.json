@@ -177,7 +177,7 @@
       "authors": "S Roy, MS Hossain, MK Badhon, SU Chowdhury, N Sumaiya, ...",
       "publication": "Journal of Environmental Management 317, 115495, 2022",
       "cited_by": {
-        "value": 19,
+        "value": 20,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16673816108404480896",
         "serpapi_link": "https://serpapi.com/search.json?cites=16673816108404480896&engine=google_scholar&hl=en",
         "cites_id": "16673816108404480896"
@@ -286,7 +286,7 @@
       "authors": "MAA Hoque, B Pradhan, N Ahmed, S Roy",
       "publication": "Science of The Total Environment 692, 10-22, 2019",
       "cited_by": {
-        "value": 166,
+        "value": 167,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=9500317096624535644",
         "serpapi_link": "https://serpapi.com/search.json?cites=9500317096624535644&engine=google_scholar&hl=en",
         "cites_id": "9500317096624535644"
@@ -300,7 +300,7 @@
       "authors": "A Emran, S Roy, MSH Bagmar, C Mitra",
       "publication": "Remote Sensing Applications: Society and Environment 11, 198-208, 2018",
       "cited_by": {
-        "value": 51,
+        "value": 52,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=15355708868035820597",
         "serpapi_link": "https://serpapi.com/search.json?cites=15355708868035820597&engine=google_scholar&hl=en",
         "cites_id": "15355708868035820597"
@@ -357,5 +357,5 @@
       "year": ""
     }
   ],
-  "updated_at": "2026-12-20T17:26:22.644723+00:00"
+  "updated_at": "2026-12-21T21:11:42.413265+00:00"
 }

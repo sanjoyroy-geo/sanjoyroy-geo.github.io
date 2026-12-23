@@ -219,7 +219,7 @@
       "authors": "S Roy, M Saha, B Dhar, S Pandit, R Nasrin",
       "publication": "Science of The Total Environment 756, 144009, 2020",
       "cited_by": {
-        "value": 69,
+        "value": 68,
         "link": "https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12781100101447754129",
         "serpapi_link": "https://serpapi.com/search.json?cites=12781100101447754129&engine=google_scholar&hl=en",
         "cites_id": "12781100101447754129"
@@ -357,5 +357,5 @@
       "year": ""
     }
   ],
-  "updated_at": "2026-12-22T19:29:04.107212+00:00"
+  "updated_at": "2026-12-23T19:11:32.350732+00:00"
 }

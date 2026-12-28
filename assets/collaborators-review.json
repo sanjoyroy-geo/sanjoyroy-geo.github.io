@@ -57,12 +57,12 @@
         "title": "Possible Causes & Solutions of Traffic Jam and Their Impact on the Economy of Dhaka City"
       },
       {
-        "id": "https://openalex.org/W2919456009",
-        "title": "Chemical Contaminants and Pollutants in the Measurable Life of Dhaka City"
-      },
-      {
         "id": "https://openalex.org/W4318618541",
         "title": "Leaning forward: What can be"
+      },
+      {
+        "id": "https://openalex.org/W2919456009",
+        "title": "Chemical Contaminants and Pollutants in the Measurable Life of Dhaka City"
       }
     ]
   },
@@ -80,8 +80,8 @@
         "title": "'The Apple Must Fall Far From the Tree'. A Case Study of an Educational School Intervention in Lyari: An Urban Slum in Pakistan."
       },
       {
-        "id": "https://openalex.org/W3033383079",
-        "title": "When the disaster strikes: Gendered (im)mobility in Bangladesh"
+        "id": "https://openalex.org/W4313406424",
+        "title": "Some Less Known Medicinal Plants of Haryana"
       }
     ]
   },
@@ -148,12 +148,12 @@
     "reason": "No unique high-confidence match",
     "candidates": [
       {
-        "id": "https://openalex.org/W4406347493",
-        "title": "Reply on RC1"
-      },
-      {
         "id": "https://openalex.org/W4406347571",
         "title": "Reply on RC2"
+      },
+      {
+        "id": "https://openalex.org/W4406347493",
+        "title": "Reply on RC1"
       }
     ]
   }

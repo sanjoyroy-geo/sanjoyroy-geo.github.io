@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T21:52:06.642801+00:00",
+  "updated_at": "2026-12-28T23:31:53.187077+00:00",
   "source": "Google Scholar via SerpApi; OpenAlex publication authorships",
   "scholar_publications": 27,
   "matched_publications": 19,
@@ -413,8 +413,8 @@
           ]
         },
         {
-          "author_id": "https://openalex.org/A5037789635",
-          "name": "Tharek Abd Rahman",
+          "author_id": "https://openalex.org/A5076481764",
+          "name": "Tamanna Rahman",
           "country_code": "BD",
           "institutions": [
             "Jagannath University"
@@ -943,7 +943,7 @@
           ]
         },
         {
-          "author_id": "https://openalex.org/A5160645715",
+          "author_id": "https://openalex.org/A5086456350",
           "name": "Xuelian Meng",
           "country_code": "US",
           "institutions": [
@@ -1016,16 +1016,16 @@
       "openalex_id": "https://openalex.org/W3106655698"
     },
     {
-      "title": "Assessing topographic controls on vegetation characteristics in Chittagong Hill Tracts (CHT) from remotely sensed data",
-      "year": "2018",
-      "doi": "https://doi.org/10.1016/j.rsase.2018.07.005",
-      "openalex_id": "https://openalex.org/W2883925956"
-    },
-    {
       "title": "Assessing marine ecosystem services richness and exposure to anthropogenic threats in small sea areas: A case study for the Lithuanian sea space",
       "year": "2020",
       "doi": "https://doi.org/10.1016/j.ecolind.2019.105730",
       "openalex_id": "https://openalex.org/W2974338229"
+    },
+    {
+      "title": "Assessing topographic controls on vegetation characteristics in Chittagong Hill Tracts (CHT) from remotely sensed data",
+      "year": "2018",
+      "doi": "https://doi.org/10.1016/j.rsase.2018.07.005",
+      "openalex_id": "https://openalex.org/W2883925956"
     },
     {
       "title": "Coastal erosion risk assessment in the dynamic estuary: The Meghna estuary case of Bangladesh coast",
@@ -1076,16 +1076,16 @@
       "openalex_id": "https://openalex.org/W4405079407"
     },
     {
-      "title": "Exposure of Coastal Ecosystem Services to Natural Hazards in the Bangladesh Coast",
-      "year": "2022",
-      "doi": "https://doi.org/10.1007/978-3-031-01980-7_29",
-      "openalex_id": "https://openalex.org/W4285265181"
-    },
-    {
       "title": "Assessment of coastal vulnerability in the era of sea level rise along the coast of Bangladesh",
       "year": "2025",
       "doi": "https://doi.org/10.1007/s11069-025-07724-z",
       "openalex_id": "https://openalex.org/W4415466794"
+    },
+    {
+      "title": "Exposure of Coastal Ecosystem Services to Natural Hazards in the Bangladesh Coast",
+      "year": "2022",
+      "doi": "https://doi.org/10.1007/978-3-031-01980-7_29",
+      "openalex_id": "https://openalex.org/W4285265181"
     },
     {
       "title": "Spatiotemporal distribution of cyclone-induced casualties in coastal Bangladesh (1970–2021): a comprehensive assessment",
